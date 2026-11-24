@@ -1,4 +1,4 @@
-﻿# Ãudio que Vende: Voz, MÃºsica e Sound Design v6.2
+# Ãudio que Vende: Voz, MÃºsica e Sound Design v6.2
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,11 +8,11 @@
 
 Curso gratuito com 12 aulas em 4 mÃ³dulos, estilo OSWork v6.2. Reconstruir HTML: `python3 montar.py`.
 
-Imagens Codex. Voz sintetizada pelo INEMAVOX/Chatterbox; mÃºsica e efeitos obtidos pelo downloader INEMAVOX. Fontes e licenÃ§as em creditos.html. Arquivos de referÃªncia de voz privados nÃ£o sÃ£o distribuÃ­dos. ComparaÃ§Ã£o sonora A/B gerada localmente, sem alegar execuÃ§Ã£o no CapCut. Estimativa: 4â€“7 horas com produÃ§Ã£o, alÃ©m das filas.
+Imagens Codex. Voz sintetizada pelo ARCKHÉVOX/Chatterbox; mÃºsica e efeitos obtidos pelo downloader ARCKHÉVOX. Fontes e licenÃ§as em creditos.html. Arquivos de referÃªncia de voz privados nÃ£o sÃ£o distribuÃ­dos. ComparaÃ§Ã£o sonora A/B gerada localmente, sem alegar execuÃ§Ã£o no CapCut. Estimativa: 4â€“7 horas com produÃ§Ã£o, alÃ©m das filas.
 
 ## English / EspaÃ±ol
 
-[English](https://inematds.github.io/curso-audio-video-ia/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-audio-video-ia/es/)
+[English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
 
@@ -28,13 +28,13 @@ Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos s
 
 EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/294-audio-que-vende-voz-musica-e-sound-design-v6-2/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/294-audio-que-vende-voz-musica-e-sound-design-v6-2/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 
