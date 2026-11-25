@@ -1,196 +1,196 @@
 {
   "slug": "audio-video-ia",
-  "title": "Ãudio que Vende: Voz, MÃºsica e Sound Design v6.2",
+  "title": "Áudio que Vende: Voz, Música e Sound Design v6.2",
   "modules": [
     {
       "title": "Escutar, planejar e escolher fontes",
-      "promise": "Defina a funÃ§Ã£o do som, organize quatro camadas e obtenha arquivos que vocÃª pode reutilizar.",
+      "promise": "Defina a funçêo do som, organize quatro camadas e obtenha arquivos que você pode reutilizar.",
       "topics": [
         {
-          "title": "Som Ã© uma escolha de atenÃ§Ã£o",
-          "concept": "Som orienta atenÃ§Ã£o, espaÃ§o e expectativa. No caso Entrelinhas, uma livraria com cafÃ© convida a uma pausa. Duda, produtora, e SÃ©rgio, dono do espaÃ§o, querem uma peÃ§a acolhedora. Um impacto agressivo pode chamar atenÃ§Ã£o e ainda assim contrariar essa intenÃ§Ã£o.",
-          "why": "Divida uma peÃ§a de vinte segundos em quatro momentos: entrada, desenvolvimento, destaque e saÃ­da. SÃ£o funÃ§Ãµes narrativas, nÃ£o uma fÃ³rmula obrigatÃ³ria. A entrada apresenta o lugar; o desenvolvimento mostra uma aÃ§Ã£o. O destaque entrega a mensagem; a saÃ­da deixa tempo para entendÃª-la.",
-          "practice": "Escreva uma intenÃ§Ã£o por momento antes de escolher a mÃºsica.",
-          "caution": "O tÃ­tulo do curso trata de comunicaÃ§Ã£o persuasiva, sem garantir vendas ou uma reaÃ§Ã£o universal."
+          "title": "Som é uma escolha de atençêo",
+          "concept": "Som orienta atençêo, espaço e expectativa. No caso Entrelinhas, uma livraria com café convida a uma pausa. Duda, produtora, e Sérgio, dono do espaço, querem uma peça acolhedora. Um impacto agressivo pode chamar atençêo e ainda assim contrariar essa intençêo.",
+          "why": "Divida uma peça de vinte segundos em quatro momentos: entrada, desenvolvimento, destaque e saída. Sêo funções narrativas, nêo uma fórmula obrigatória. A entrada apresenta o lugar; o desenvolvimento mostra uma açêo. O destaque entrega a mensagem; a saída deixa tempo para entendê-la.",
+          "practice": "Escreva uma intençêo por momento antes de escolher a música.",
+          "caution": "O título do curso trata de comunicaçêo persuasiva, sem garantir vendas ou uma reaçêo universal."
         },
         {
           "title": "Contraste precisa ter motivo",
-          "concept": "Uma pausa curta pode destacar o som seguinte. Um ambiente contÃ­nuo ajuda a unir cortes. Um efeito pontua uma aÃ§Ã£o, enquanto a voz conduz a mensagem. NÃ£o coloque tudo forte o tempo inteiro. A atenÃ§Ã£o precisa de variaÃ§Ã£o e espaÃ§o.",
-          "why": "GÃªnero musical traz associaÃ§Ãµes, mas elas variam conforme pÃºblico e contexto. Teste a mesma imagem com dois climas antes de decidir. Uma assinatura sonora Ã© um motivo curto e reconhecÃ­vel; repetir um ruÃ­do aleatÃ³rio nÃ£o cria identidade por si sÃ³.",
-          "practice": "Compare os Ã¡udios de demonstraÃ§Ã£o quando chegar Ã s aulas de mistura.",
-          "caution": "NÃ£o confunda emoÃ§Ã£o pretendida com emoÃ§Ã£o comprovada no pÃºblico."
+          "concept": "Uma pausa curta pode destacar o som seguinte. Um ambiente contínuo ajuda a unir cortes. Um efeito pontua uma açêo, enquanto a voz conduz a mensagem. Nêo coloque tudo forte o tempo inteiro. A atençêo precisa de variaçêo e espaço.",
+          "why": "Gênero musical traz associações, mas elas variam conforme público e contexto. Teste a mesma imagem com dois climas antes de decidir. Uma assinatura sonora é um motivo curto e reconhecível; repetir um ruído aleatório nêo cria identidade por si só.",
+          "practice": "Compare os áudios de demonstraçêo quando chegar às aulas de mistura.",
+          "caution": "Nêo confunda emoçêo pretendida com emoçêo comprovada no público."
         },
         {
           "title": "Quatro camadas, quatro perguntas",
-          "concept": "A voz diz o que precisa ser entendido. A mÃºsica conduz ritmo e clima. Os efeitos destacam aÃ§Ãµes ou transiÃ§Ãµes. A ambiÃªncia sugere o espaÃ§o e preenche o fundo. Esses papÃ©is podem se sobrepor, mas separÃ¡-los facilita ouvir e corrigir.",
-          "why": "No projeto Entrelinhas, a voz convida Ã  pausa. A mÃºsica Ã© leve. XÃ­cara, colher e pÃ¡gina formam os trÃªs efeitos. Um som discreto de sala mantÃ©m continuidade. NÃ£o Ã© preciso usar todos ao mesmo tempo para provar que existem quatro camadas.",
-          "practice": "Crie uma lista de arquivos por funÃ§Ã£o e mantenha a voz identificada.",
-          "caution": "AmbiÃªncia contÃ­nua nÃ£o substitui um efeito pontual sincronizado com a aÃ§Ã£o."
+          "concept": "A voz diz o que precisa ser entendido. A música conduz ritmo e clima. Os efeitos destacam ações ou transições. A ambiência sugere o espaço e preenche o fundo. Esses papéis podem se sobrepor, mas separá-los facilita ouvir e corrigir.",
+          "why": "No projeto Entrelinhas, a voz convida à pausa. A música é leve. Xícara, colher e página formam os três efeitos. Um som discreto de sala mantém continuidade. Nêo é preciso usar todos ao mesmo tempo para provar que existem quatro camadas.",
+          "practice": "Crie uma lista de arquivos por funçêo e mantenha a voz identificada.",
+          "caution": "Ambiência contínua nêo substitui um efeito pontual sincronizado com a açêo."
         },
         {
           "title": "A hierarquia vem antes dos ajustes",
-          "concept": "Comece ouvindo apenas a voz. Depois acrescente mÃºsica, ambiente e efeitos, um de cada vez. Se uma palavra fica difÃ­cil, identifique qual camada a encobriu. Aumentar tudo mantÃ©m a disputa e pode produzir distorÃ§Ã£o.",
-          "why": "Silenciar uma camada temporariamente Ã© um teste de diagnÃ³stico. Se a peÃ§a melhora sem ela, reduza, encurte ou retire. A meta Ã© funÃ§Ã£o, nÃ£o quantidade. Na mistura final, a voz precisa continuar clara no volume habitual de escuta.",
-          "practice": "No editor, nomeie ou reconheÃ§a as faixas e teste o botÃ£o de silenciar.",
-          "caution": "A aparÃªncia grande da onda sonora nÃ£o comprova clareza da fala."
+          "concept": "Comece ouvindo apenas a voz. Depois acrescente música, ambiente e efeitos, um de cada vez. Se uma palavra fica difícil, identifique qual camada a encobriu. Aumentar tudo mantém a disputa e pode produzir distorçêo.",
+          "why": "Silenciar uma camada temporariamente é um teste de diagnóstico. Se a peça melhora sem ela, reduza, encurte ou retire. A meta é funçêo, nêo quantidade. Na mistura final, a voz precisa continuar clara no volume habitual de escuta.",
+          "practice": "No editor, nomeie ou reconheça as faixas e teste o botêo de silenciar.",
+          "caution": "A aparência grande da onda sonora nêo comprova clareza da fala."
         },
         {
-          "title": "Registre a permissÃ£o junto do arquivo",
-          "concept": "O kit deste curso inclui mÃºsica atribuÃ­da ao autor e efeitos disponibilizados sob CC0. Abra os crÃ©ditos ao baixar. CC0 permite ampla reutilizaÃ§Ã£o; a mÃºsica sob CC BY exige atribuiÃ§Ã£o conforme a licenÃ§a. Preserve os crÃ©ditos e informe alteraÃ§Ãµes feitas no trecho.",
-          "why": "Um arquivo acessÃ­vel ao pÃºblico ou uma assinatura de biblioteca nÃ£o autoriza automaticamente distribuir o arquivo separado. Confira o uso pretendido: ouvir, incluir numa peÃ§a ou redistribuir a fonte. Para materiais de clientes, registre a condiÃ§Ã£o especÃ­fica antes de publicar.",
-          "practice": "Guarde uma cÃ³pia ou endereÃ§o da licenÃ§a junto do nome do arquivo.",
-          "caution": "O curso Ã© gratuito; as condiÃ§Ãµes de cada fonte continuam valendo."
+          "title": "Registre a permissêo junto do arquivo",
+          "concept": "O kit deste curso inclui música atribuída ao autor e efeitos disponibilizados sob CC0. Abra os créditos ao baixar. CC0 permite ampla reutilizaçêo; a música sob CC BY exige atribuiçêo conforme a licença. Preserve os créditos e informe alterações feitas no trecho.",
+          "why": "Um arquivo acessível ao público ou uma assinatura de biblioteca nêo autoriza automaticamente distribuir o arquivo separado. Confira o uso pretendido: ouvir, incluir numa peça ou redistribuir a fonte. Para materiais de clientes, registre a condiçêo específica antes de publicar.",
+          "practice": "Guarde uma cópia ou endereço da licença junto do nome do arquivo.",
+          "caution": "O curso é gratuito; as condições de cada fonte continuam valendo."
         },
         {
-          "title": "Use o caminho disponÃ­vel sem perder a origem",
-          "concept": "Na comunidade, o ARCKHÉVOX pode baixar arquivos por endereÃ§o e gerar voz. Ã‰ necessÃ¡rio ter acesso Ã  instÃ¢ncia oferecida pelo responsÃ¡vel. NÃ£o existe uma conta pÃºblica universal presumida. Se vocÃª nÃ£o tem esse acesso, use o kit pronto desta aula ou baixe diretamente da fonte autorizada.",
-          "why": "O kit foi obtido pelo recurso de baixar arquivos do ARCKHÉVOX. Os efeitos sÃ£o prÃ©vias em MP3 disponibilizadas pelas fontes, adequadas para os exercÃ­cios. NÃ£o foram usados os quatro Ã¡udios privados do acervo de referÃªncia. Para entregar a um cliente, confira a qualidade e a licenÃ§a do arquivo escolhido.",
-          "practice": "Renomeie uma cÃ³pia com objeto, aÃ§Ã£o e variante, mantendo os crÃ©ditos.",
-          "caution": "NÃ£o cole endereÃ§os de conteÃºdos privados em serviÃ§os externos sem autorizaÃ§Ã£o."
+          "title": "Use o caminho disponível sem perder a origem",
+          "concept": "Na comunidade, o ARCKH�VOX pode baixar arquivos por endereço e gerar voz. �? necessário ter acesso à instância oferecida pelo responsável. Nêo existe uma conta pública universal presumida. Se você nêo tem esse acesso, use o kit pronto desta aula ou baixe diretamente da fonte autorizada.",
+          "why": "O kit foi obtido pelo recurso de baixar arquivos do ARCKH�VOX. Os efeitos sêo prévias em MP3 disponibilizadas pelas fontes, adequadas para os exercícios. Nêo foram usados os quatro áudios privados do acervo de referência. Para entregar a um cliente, confira a qualidade e a licença do arquivo escolhido.",
+          "practice": "Renomeie uma cópia com objeto, açêo e variante, mantendo os créditos.",
+          "caution": "Nêo cole endereços de conteúdos privados em serviços externos sem autorizaçêo."
         }
       ]
     },
     {
-      "title": "Voz e mÃºsica com intenÃ§Ã£o",
-      "promise": "Produza uma fala curta, corrija frases e escolha mÃºsica que deixe espaÃ§o para a mensagem.",
+      "title": "Voz e música com intençêo",
+      "promise": "Produza uma fala curta, corrija frases e escolha música que deixe espaço para a mensagem.",
       "topics": [
         {
           "title": "Escreva para a boca e para o tempo",
-          "concept": "Use frases curtas e palavras que vocÃª falaria. Leia o roteiro em voz alta e observe a duraÃ§Ã£o no gravador. Para Entrelinhas: Entre uma pÃ¡gina e outra, faÃ§a uma pausa. Aqui, vocÃª encontra cafÃ© e boas histÃ³rias. Escolha seu prÃ³ximo capÃ­tulo.",
-          "why": "VocÃª pode gravar a prÃ³pria voz num lugar tranquilo. Mantenha distÃ¢ncia estÃ¡vel do microfone e evite falar diretamente sobre ele. FaÃ§a um teste e ouÃ§a antes de gravar tudo. Para sÃ­ntese, escolha portuguÃªs e uma voz disponÃ­vel, sem presumir que o nome existe em todo serviÃ§o.",
-          "practice": "Grave duas leituras de uma frase e compare clareza, ritmo e ruÃ­do.",
-          "caution": "NÃ£o tente corrigir um roteiro excessivo acelerando a voz atÃ© perder a compreensÃ£o."
+          "concept": "Use frases curtas e palavras que você falaria. Leia o roteiro em voz alta e observe a duraçêo no gravador. Para Entrelinhas: Entre uma página e outra, faça uma pausa. Aqui, você encontra café e boas histórias. Escolha seu próximo capítulo.",
+          "why": "Você pode gravar a própria voz num lugar tranquilo. Mantenha distância estável do microfone e evite falar diretamente sobre ele. Faça um teste e ouça antes de gravar tudo. Para síntese, escolha português e uma voz disponível, sem presumir que o nome existe em todo serviço.",
+          "practice": "Grave duas leituras de uma frase e compare clareza, ritmo e ruído.",
+          "caution": "Nêo tente corrigir um roteiro excessivo acelerando a voz até perder a compreensêo."
         },
         {
           "title": "Gere e confira o arquivo real",
-          "concept": "No ARCKHÉVOX autorizado, abra a Ã¡rea de texto para voz, escolha o mecanismo e a voz disponÃ­veis e envie o texto. Aguarde o trabalho terminar, baixe e ouÃ§a. Sem acesso, grave vocÃª mesmo. O exemplo do kit foi sintetizado no ARCKHÉVOX com Chatterbox.",
-          "why": "ElevenLabs Ã© alternativa: entre em Text to Speech, escolha uma voz e o modelo adequado. No Eleven v3, marcaÃ§Ãµes de atuaÃ§Ã£o entre colchetes podem orientar a fala. Elas nÃ£o sÃ£o comandos universais para outros modelos. Confira o resultado, a pronÃºncia dos nomes e eventuais palavras omitidas.",
-          "practice": "ProduÃ§Ã£o adicional: gere outra versÃ£o somente se houver uma diferenÃ§a concreta a testar.",
-          "caution": "Conta, recursos, limites e custos precisam ser conferidos antes da geraÃ§Ã£o."
+          "concept": "No ARCKH�VOX autorizado, abra a área de texto para voz, escolha o mecanismo e a voz disponíveis e envie o texto. Aguarde o trabalho terminar, baixe e ouça. Sem acesso, grave você mesmo. O exemplo do kit foi sintetizado no ARCKH�VOX com Chatterbox.",
+          "why": "ElevenLabs é alternativa: entre em Text to Speech, escolha uma voz e o modelo adequado. No Eleven v3, marcações de atuaçêo entre colchetes podem orientar a fala. Elas nêo sêo comandos universais para outros modelos. Confira o resultado, a pronúncia dos nomes e eventuais palavras omitidas.",
+          "practice": "Produçêo adicional: gere outra versêo somente se houver uma diferença concreta a testar.",
+          "caution": "Conta, recursos, limites e custos precisam ser conferidos antes da geraçêo."
         },
         {
           "title": "Localize a falha pelo ouvido",
-          "concept": "Abra o CapCut e crie um projeto. Importe seu vÃ­deo ou imagens e o arquivo de voz. Arraste-os para a linha do tempo, onde as faixas representam a sequÃªncia. Amplie a regiÃ£o da frase e posicione o cursor antes e depois dela.",
-          "why": "Use dividir para separar o trecho, preservando a cÃ³pia original. NÃ£o corte no meio de uma palavra ou respiraÃ§Ã£o importante. Se o problema Ã© texto, grave ou gere a frase corrigida com a mesma voz. Se Ã© apenas silÃªncio excessivo, reduza o intervalo com cuidado.",
-          "practice": "Marque o inÃ­cio e o fim da frase problemÃ¡tica antes de editar.",
-          "caution": "Uma onda pequena pode ser uma sÃ­laba fraca; nÃ£o apague sÃ³ pela aparÃªncia."
+          "concept": "Abra o CapCut e crie um projeto. Importe seu vídeo ou imagens e o arquivo de voz. Arraste-os para a linha do tempo, onde as faixas representam a sequência. Amplie a regiêo da frase e posicione o cursor antes e depois dela.",
+          "why": "Use dividir para separar o trecho, preservando a cópia original. Nêo corte no meio de uma palavra ou respiraçêo importante. Se o problema é texto, grave ou gere a frase corrigida com a mesma voz. Se é apenas silêncio excessivo, reduza o intervalo com cuidado.",
+          "practice": "Marque o início e o fim da frase problemática antes de editar.",
+          "caution": "Uma onda pequena pode ser uma sílaba fraca; nêo apague só pela aparência."
         },
         {
-          "title": "OuÃ§a a emenda no contexto",
-          "concept": "Coloque a frase corrigida no lugar da antiga e ajuste o espaÃ§o entre elas. Compare volume, timbre e ritmo. Um fade, entrada ou saÃ­da gradual do som, suaviza a borda, mas nÃ£o conserta uma palavra cortada. OuÃ§a a frase anterior, a nova e a seguinte juntas.",
-          "why": "Se a voz parece mudar de pessoa, tente uma nova tomada com configuraÃ§Ã£o consistente. NÃ£o empilhe duas versÃµes simultaneamente sem perceber. Exporte uma prÃ©via curta e confira fora do editor. Se nenhuma correÃ§Ã£o Ã© necessÃ¡ria, teste numa cÃ³pia e preserve a versÃ£o original.",
-          "practice": "ContinuaÃ§Ã£o: reveja todas as emendas depois de adicionar mÃºsica.",
-          "caution": "O preview do editor nÃ£o substitui conferir o arquivo exportado."
+          "title": "Ouça a emenda no contexto",
+          "concept": "Coloque a frase corrigida no lugar da antiga e ajuste o espaço entre elas. Compare volume, timbre e ritmo. Um fade, entrada ou saída gradual do som, suaviza a borda, mas nêo conserta uma palavra cortada. Ouça a frase anterior, a nova e a seguinte juntas.",
+          "why": "Se a voz parece mudar de pessoa, tente uma nova tomada com configuraçêo consistente. Nêo empilhe duas versões simultaneamente sem perceber. Exporte uma prévia curta e confira fora do editor. Se nenhuma correçêo é necessária, teste numa cópia e preserve a versêo original.",
+          "practice": "Continuaçêo: reveja todas as emendas depois de adicionar música.",
+          "caution": "O preview do editor nêo substitui conferir o arquivo exportado."
         },
         {
           "title": "Clima, pulso e densidade",
-          "concept": "Compare duas possibilidades mantendo a mesma voz. Observe clima, velocidade percebida e quantidade de elementos. Instrumentos que ocupam muito espaÃ§o podem encobrir palavras mesmo sem parecer muito altos. Uma faixa instrumental simples facilita o primeiro exercÃ­cio.",
-          "why": "No kit, Carefree oferece um clima leve para experimentar. Isso nÃ£o prova que seja a melhor escolha para qualquer livraria. Recorte um trecho que tenha entrada e saÃ­da utilizÃ¡veis. Evite terminar no meio de o inÃ­cio forte de uma nota ou de uma frase musical sem intenÃ§Ã£o.",
-          "practice": "OuÃ§a a voz com mÃºsica e depois silencie a mÃºsica para perceber a diferenÃ§a.",
-          "caution": "Uma canÃ§Ã£o famosa pode dominar a atenÃ§Ã£o e ainda exigir direitos que vocÃª nÃ£o possui."
+          "concept": "Compare duas possibilidades mantendo a mesma voz. Observe clima, velocidade percebida e quantidade de elementos. Instrumentos que ocupam muito espaço podem encobrir palavras mesmo sem parecer muito altos. Uma faixa instrumental simples facilita o primeiro exercício.",
+          "why": "No kit, Carefree oferece um clima leve para experimentar. Isso nêo prova que seja a melhor escolha para qualquer livraria. Recorte um trecho que tenha entrada e saída utilizáveis. Evite terminar no meio de o início forte de uma nota ou de uma frase musical sem intençêo.",
+          "practice": "Ouça a voz com música e depois silencie a música para perceber a diferença.",
+          "caution": "Uma cançêo famosa pode dominar a atençêo e ainda exigir direitos que você nêo possui."
         },
         {
-          "title": "GeraÃ§Ã£o musical Ã© uma alternativa de produÃ§Ã£o",
-          "concept": "Se quiser criar uma opÃ§Ã£o no Suno, abra Create e escolha o modo disponÃ­vel. Descreva clima, instrumentos, andamento desejado e ausÃªncia de canto para esta peÃ§a. Exemplo: instrumental acolhedor, cordas leves, percussÃ£o discreta, espaÃ§o para narraÃ§Ã£o e final suave.",
-          "why": "Confira direitos e condiÃ§Ãµes para baixar na sua conta antes de usar a faixa fora do serviÃ§o. As regras podem mudar entre planos e datas. Para uma versÃ£o cantada, escreva uma letra prÃ³pria ou peÃ§a ao chat um rascunho original e revise. NÃ£o copie letra de terceiros.",
-          "practice": "ContinuaÃ§Ã£o opcional: gere e revise uma alternativa, registrando configuraÃ§Ã£o, custo e condiÃ§Ã£o de uso.",
-          "caution": "Ter uma assinatura hoje nÃ£o comprova os direitos de qualquer arquivo criado ou baixado em outra situaÃ§Ã£o."
+          "title": "Geraçêo musical é uma alternativa de produçêo",
+          "concept": "Se quiser criar uma opçêo no Suno, abra Create e escolha o modo disponível. Descreva clima, instrumentos, andamento desejado e ausência de canto para esta peça. Exemplo: instrumental acolhedor, cordas leves, percussêo discreta, espaço para narraçêo e final suave.",
+          "why": "Confira direitos e condições para baixar na sua conta antes de usar a faixa fora do serviço. As regras podem mudar entre planos e datas. Para uma versêo cantada, escreva uma letra própria ou peça ao chat um rascunho original e revise. Nêo copie letra de terceiros.",
+          "practice": "Continuaçêo opcional: gere e revise uma alternativa, registrando configuraçêo, custo e condiçêo de uso.",
+          "caution": "Ter uma assinatura hoje nêo comprova os direitos de qualquer arquivo criado ou baixado em outra situaçêo."
         }
       ]
     },
     {
       "title": "Efeitos, cortes e controle de volume",
-      "promise": "Sincronize aÃ§Ãµes, teste passagens entre planos e faÃ§a a mÃºsica abrir espaÃ§o para a voz.",
+      "promise": "Sincronize ações, teste passagens entre planos e faça a música abrir espaço para a voz.",
       "topics": [
         {
-          "title": "Ambiente, aÃ§Ã£o e impacto nÃ£o sÃ£o iguais",
-          "concept": "AmbiÃªncia descreve o fundo contÃ­nuo. Foley Ã© o som de uma aÃ§Ã£o fÃ­sica recriada ou reforÃ§ada, como xÃ­cara e pÃ¡gina. Um impacto destaca uma revelaÃ§Ã£o ou corte. A classificaÃ§Ã£o ajuda a escolher, mas nÃ£o obriga a usar impacto quando a cena pede delicadeza.",
-          "why": "No kit, xÃ­cara, colher e pÃ¡gina sÃ£o efeitos pontuais. Importe-os para faixas separadas e escute cada um. Posicione o comeÃ§o audÃ­vel no contato ou movimento relevante. O inÃ­cio do arquivo pode conter silÃªncio; alinhe pelo que se ouve, nÃ£o apenas pela borda.",
-          "practice": "Assista uma aÃ§Ã£o repetidamente e mova o efeito atÃ© perceber a relaÃ§Ã£o.",
-          "caution": "Um efeito por corte Ã© um ponto de partida didÃ¡tico, nÃ£o uma obrigaÃ§Ã£o para toda montagem."
+          "title": "Ambiente, açêo e impacto nêo sêo iguais",
+          "concept": "Ambiência descreve o fundo contínuo. Foley é o som de uma açêo física recriada ou reforçada, como xícara e página. Um impacto destaca uma revelaçêo ou corte. A classificaçêo ajuda a escolher, mas nêo obriga a usar impacto quando a cena pede delicadeza.",
+          "why": "No kit, xícara, colher e página sêo efeitos pontuais. Importe-os para faixas separadas e escute cada um. Posicione o começo audível no contato ou movimento relevante. O início do arquivo pode conter silêncio; alinhe pelo que se ouve, nêo apenas pela borda.",
+          "practice": "Assista uma açêo repetidamente e mova o efeito até perceber a relaçêo.",
+          "caution": "Um efeito por corte é um ponto de partida didático, nêo uma obrigaçêo para toda montagem."
         },
         {
-          "title": "Descreva a aÃ§Ã£o se precisar buscar ou gerar",
-          "concept": "Um pedido Ãºtil informa objeto, aÃ§Ã£o, espaÃ§o e duraÃ§Ã£o aproximada. Exemplo: xÃ­cara cerÃ¢mica pousando numa mesa de madeira, um contato curto, ambiente interno, sem fala nem mÃºsica. Uma descriÃ§Ã£o genÃ©rica como som cARCKHÉtogrÃ¡fico nÃ£o identifica o evento.",
-          "why": "Para esta prÃ¡tica, os efeitos do kit bastam. Se usar um gerador, confirme o recurso e o custo e revise a duraÃ§Ã£o real. Uma ferramenta pode acrescentar reverberaÃ§Ã£o ou sons indesejados. A biblioteca prÃ³pria deve guardar a versÃ£o limpa e uma nota sobre a fonte.",
-          "practice": "ContinuaÃ§Ã£o opcional: grave um objeto seu e compare com o efeito escolhido.",
-          "caution": "NÃ£o aumente demais um ruÃ­do fraco a ponto de tornar o fundo mais alto que o evento."
+          "title": "Descreva a açêo se precisar buscar ou gerar",
+          "concept": "Um pedido útil informa objeto, açêo, espaço e duraçêo aproximada. Exemplo: xícara cerâmica pousando numa mesa de madeira, um contato curto, ambiente interno, sem fala nem música. Uma descriçêo genérica como som cARCKH�tográfico nêo identifica o evento.",
+          "why": "Para esta prática, os efeitos do kit bastam. Se usar um gerador, confirme o recurso e o custo e revise a duraçêo real. Uma ferramenta pode acrescentar reverberaçêo ou sons indesejados. A biblioteca própria deve guardar a versêo limpa e uma nota sobre a fonte.",
+          "practice": "Continuaçêo opcional: grave um objeto seu e compare com o efeito escolhido.",
+          "caution": "Nêo aumente demais um ruído fraco a ponto de tornar o fundo mais alto que o evento."
         },
         {
-          "title": "Cinco recursos, cinco funÃ§Ãµes",
-          "concept": "Cortar antes da aÃ§Ã£o prepara expectativa. Cortar durante o movimento ajuda a ligar dois enquadramentos. No corte J, o som da prÃ³xima cena chega antes da imagem. No corte L, o som da cena anterior continua depois da troca visual. O quinto recurso Ã© uma pausa intencional antes do destaque.",
-          "why": "Esses recursos nÃ£o precisam aparecer todos na mesma peÃ§a. Escolha um problema que deseja resolver. Uma virada de pÃ¡gina pode comeÃ§ar antes de mostrar o livro. Uma fala pode continuar sobre a imagem da xÃ­cara. Descreva qual som pertence a qual cena antes de mover as faixas.",
+          "title": "Cinco recursos, cinco funções",
+          "concept": "Cortar antes da açêo prepara expectativa. Cortar durante o movimento ajuda a ligar dois enquadramentos. No corte J, o som da próxima cena chega antes da imagem. No corte L, o som da cena anterior continua depois da troca visual. O quinto recurso é uma pausa intencional antes do destaque.",
+          "why": "Esses recursos nêo precisam aparecer todos na mesma peça. Escolha um problema que deseja resolver. Uma virada de página pode começar antes de mostrar o livro. Uma fala pode continuar sobre a imagem da xícara. Descreva qual som pertence a qual cena antes de mover as faixas.",
           "practice": "Desenhe duas faixas, imagem e som, para visualizar o deslocamento.",
-          "caution": "Um som contÃ­nuo sob dois planos nÃ£o comprova sozinho que vocÃª criou um corte J ou L."
+          "caution": "Um som contínuo sob dois planos nêo comprova sozinho que você criou um corte J ou L."
         },
         {
-          "title": "Teste numa cÃ³pia da sequÃªncia",
-          "concept": "Duplique ou salve uma versÃ£o do projeto antes de mudar a passagem. No CapCut, mantenha Ã¡udio e vÃ­deo separados quando precisar deslocar sÃ³ o som. Escolha dois planos e deixe o som seguinte entrar um pouco antes da mudanÃ§a visual. Depois teste a alternativa de prolongar o som anterior.",
-          "why": "OuÃ§a e assista cada versÃ£o. Confira se a passagem ficou mais compreensÃ­vel e se o evento ainda parece intencional. Um deslocamento grande pode sugerir uma aÃ§Ã£o fora de sincronia. Volte ao corte simples quando a mudanÃ§a nÃ£o ajuda.",
-          "practice": "ContinuaÃ§Ã£o: teste os outros recursos em cenas adequadas, um por vez.",
-          "caution": "NÃ£o desloque toda a narraÃ§Ã£o sem verificar as relaÃ§Ãµes com o restante das imagens."
+          "title": "Teste numa cópia da sequência",
+          "concept": "Duplique ou salve uma versêo do projeto antes de mudar a passagem. No CapCut, mantenha áudio e vídeo separados quando precisar deslocar só o som. Escolha dois planos e deixe o som seguinte entrar um pouco antes da mudança visual. Depois teste a alternativa de prolongar o som anterior.",
+          "why": "Ouça e assista cada versêo. Confira se a passagem ficou mais compreensível e se o evento ainda parece intencional. Um deslocamento grande pode sugerir uma açêo fora de sincronia. Volte ao corte simples quando a mudança nêo ajuda.",
+          "practice": "Continuaçêo: teste os outros recursos em cenas adequadas, um por vez.",
+          "caution": "Nêo desloque toda a narraçêo sem verificar as relações com o restante das imagens."
         },
         {
-          "title": "Ducking Ã© uma mudanÃ§a de nÃ­vel no tempo",
-          "concept": "Ducking significa reduzir uma camada quando outra precisa aparecer. Aqui, a mÃºsica baixa durante a voz e volta depois. Pode ser automÃ¡tico, quando o editor oferece o recurso, ou manual. O objetivo Ã© preservar palavras sem fazer a mÃºsica saltar de volume a cada sÃ­laba.",
-          "why": "Comece por uma frase. Escute voz e mÃºsica juntas e localize onde a primeira palavra precisa de espaÃ§o. A reduÃ§Ã£o deve chegar a tempo de preservÃ¡-la. A volta pode ser gradual, acompanhando a pausa e a intenÃ§Ã£o da peÃ§a.",
-          "practice": "Compare uma reduÃ§Ã£o suave e outra abrupta para perceber a diferenÃ§a.",
-          "caution": "NÃ£o existe um Ãºnico valor de volume adequado para arquivos com nÃ­veis tÃ£o diferentes."
+          "title": "Ducking é uma mudança de nível no tempo",
+          "concept": "Ducking significa reduzir uma camada quando outra precisa aparecer. Aqui, a música baixa durante a voz e volta depois. Pode ser automático, quando o editor oferece o recurso, ou manual. O objetivo é preservar palavras sem fazer a música saltar de volume a cada sílaba.",
+          "why": "Comece por uma frase. Escute voz e música juntas e localize onde a primeira palavra precisa de espaço. A reduçêo deve chegar a tempo de preservá-la. A volta pode ser gradual, acompanhando a pausa e a intençêo da peça.",
+          "practice": "Compare uma reduçêo suave e outra abrupta para perceber a diferença.",
+          "caution": "Nêo existe um único valor de volume adequado para arquivos com níveis têo diferentes."
         },
         {
-          "title": "Quatro pontos tornam o ajuste visÃ­vel",
-          "concept": "Selecione a mÃºsica no CapCut e localize Volume. Posicione o cursor antes da fala e use o controle de adicionar ponto, geralmente um losango. O primeiro guarda o nÃ­vel original. No comeÃ§o da fala, adicione o segundo com volume reduzido. No fim, adicione o terceiro mantendo esse nÃ­vel baixo. Depois da fala, adicione o quarto no nÃ­vel inicial.",
-          "why": "Esses pontos sÃ£o chamados keyframes: guardam valores em momentos da ediÃ§Ã£o. Se o recurso nÃ£o existir, use Dividir para separar trechos da mÃºsica. Ajuste Volume em cada trecho e Fade nas junÃ§Ãµes. Fade significa entrada ou saÃ­da gradual do som. OuÃ§a a passagem e exporte uma prÃ©via para conferir.",
-          "practice": "ProduÃ§Ã£o adicional: repita o ajuste nas demais falas, sem copiar valores cegamente.",
-          "caution": "Um fade muito longo pode abaixar a mÃºsica cedo demais ou cobrir a primeira palavra."
+          "title": "Quatro pontos tornam o ajuste visível",
+          "concept": "Selecione a música no CapCut e localize Volume. Posicione o cursor antes da fala e use o controle de adicionar ponto, geralmente um losango. O primeiro guarda o nível original. No começo da fala, adicione o segundo com volume reduzido. No fim, adicione o terceiro mantendo esse nível baixo. Depois da fala, adicione o quarto no nível inicial.",
+          "why": "Esses pontos sêo chamados keyframes: guardam valores em momentos da ediçêo. Se o recurso nêo existir, use Dividir para separar trechos da música. Ajuste Volume em cada trecho e Fade nas junções. Fade significa entrada ou saída gradual do som. Ouça a passagem e exporte uma prévia para conferir.",
+          "practice": "Produçêo adicional: repita o ajuste nas demais falas, sem copiar valores cegamente.",
+          "caution": "Um fade muito longo pode abaixar a música cedo demais ou cobrir a primeira palavra."
         }
       ]
     },
     {
       "title": "Mistura, biblioteca e entrega",
-      "promise": "Revise a hierarquia em aparelhos diferentes, organize os arquivos e exporte uma comparaÃ§Ã£o com e sem efeitos.",
+      "promise": "Revise a hierarquia em aparelhos diferentes, organize os arquivos e exporte uma comparaçêo com e sem efeitos.",
       "topics": [
         {
           "title": "Escute uma camada e depois o conjunto",
-          "concept": "OuÃ§a primeiro a voz sozinha, depois acrescente mÃºsica, ambiente e efeitos. Anote o instante em que a clareza muda. Se o problema aparece com um efeito, reduza ou reposicione esse efeito. NÃ£o altere todas as faixas ao mesmo tempo, pois vocÃª perde a causa da mudanÃ§a.",
-          "why": "O indicador de nÃ­vel ajuda a perceber picos e possÃ­vel saturaÃ§Ã£o, mas o ouvido continua necessÃ¡rio. DistorÃ§Ã£o pode soar Ã¡spera ou estalada. Reduza o nÃ­vel da fonte problemÃ¡tica e confira novamente. Nenhum nÃºmero Ãºnico garante qualidade em todos os arquivos, aparelhos e destinos.",
-          "practice": "Use volume de escuta confortÃ¡vel e constante para comparar ajustes.",
+          "concept": "Ouça primeiro a voz sozinha, depois acrescente música, ambiente e efeitos. Anote o instante em que a clareza muda. Se o problema aparece com um efeito, reduza ou reposicione esse efeito. Nêo altere todas as faixas ao mesmo tempo, pois você perde a causa da mudança.",
+          "why": "O indicador de nível ajuda a perceber picos e possível saturaçêo, mas o ouvido continua necessário. Distorçêo pode soar áspera ou estalada. Reduza o nível da fonte problemática e confira novamente. Nenhum número único garante qualidade em todos os arquivos, aparelhos e destinos.",
+          "practice": "Use volume de escuta confortável e constante para comparar ajustes.",
           "caution": "Aumentar o volume do aparelho pode esconder uma mistura fraca sem resolver o arquivo."
         },
         {
-          "title": "SilÃªncio tambÃ©m precisa ser conferido",
-          "concept": "Uma pausa pode valorizar o convite final. SilÃªncio digital absoluto e ambiente discreto produzem sensaÃ§Ãµes diferentes. Teste a retirada de uma camada e escute se a passagem ficou natural. Fades suavizam bordas, mas nÃ£o devem apagar ataques importantes nem cortar palavras.",
-          "why": "Exporte uma prÃ©via e ouÃ§a no fone e no alto-falante do celular. Se sÃ³ houver um aparelho, registre essa limitaÃ§Ã£o e faÃ§a o segundo teste depois. Confira a mensagem sem olhar o roteiro. Pergunte a outra pessoa o que entendeu quando isso for possÃ­vel.",
-          "practice": "ContinuaÃ§Ã£o: repita a revisÃ£o apÃ³s qualquer alteraÃ§Ã£o de voz ou mÃºsica.",
-          "caution": "Uma segunda escuta informal nÃ£o Ã© pesquisa de pÃºblico nem comprovaÃ§Ã£o de resultado comercial."
+          "title": "Silêncio também precisa ser conferido",
+          "concept": "Uma pausa pode valorizar o convite final. Silêncio digital absoluto e ambiente discreto produzem sensações diferentes. Teste a retirada de uma camada e escute se a passagem ficou natural. Fades suavizam bordas, mas nêo devem apagar ataques importantes nem cortar palavras.",
+          "why": "Exporte uma prévia e ouça no fone e no alto-falante do celular. Se só houver um aparelho, registre essa limitaçêo e faça o segundo teste depois. Confira a mensagem sem olhar o roteiro. Pergunte a outra pessoa o que entendeu quando isso for possível.",
+          "practice": "Continuaçêo: repita a revisêo após qualquer alteraçêo de voz ou música.",
+          "caution": "Uma segunda escuta informal nêo é pesquisa de público nem comprovaçêo de resultado comercial."
         },
         {
           "title": "Nomeie pelo evento e pela variante",
-          "concept": "Use nomes que indiquem objeto, aÃ§Ã£o e versÃ£o. Exemplos: xicara_mesa_curto_01 e pagina_virada_suave_01. Separe arquivos originais, trechos editados e misturas exportadas. NÃ£o sobrescreva a fonte quando fizer um corte ou alterar o volume.",
-          "why": "Uma biblioteca pequena e conhecida vale mais que centenas de arquivos nunca ouvidos. Guarde duraÃ§Ã£o, qualidade percebida e uso tÃ­pico numa ficha. O nome nÃ£o precisa conter todas as informaÃ§Ãµes; a ficha preserva detalhes e licenÃ§a sem ficar ilegÃ­vel.",
-          "practice": "Renomeie cÃ³pias do kit e confira se o editor ainda encontra os arquivos usados.",
-          "caution": "Mover arquivos depois de editar pode quebrar vÃ­nculos no projeto; mantenha uma pasta estÃ¡vel."
+          "concept": "Use nomes que indiquem objeto, açêo e versêo. Exemplos: xicara_mesa_curto_01 e pagina_virada_suave_01. Separe arquivos originais, trechos editados e misturas exportadas. Nêo sobrescreva a fonte quando fizer um corte ou alterar o volume.",
+          "why": "Uma biblioteca pequena e conhecida vale mais que centenas de arquivos nunca ouvidos. Guarde duraçêo, qualidade percebida e uso típico numa ficha. O nome nêo precisa conter todas as informações; a ficha preserva detalhes e licença sem ficar ilegível.",
+          "practice": "Renomeie cópias do kit e confira se o editor ainda encontra os arquivos usados.",
+          "caution": "Mover arquivos depois de editar pode quebrar vínculos no projeto; mantenha uma pasta estável."
         },
         {
           "title": "Registre o que foi usado de verdade",
-          "concept": "A entrega precisa listar os sons presentes, seus crÃ©ditos e as alteraÃ§Ãµes. Uma alternativa descartada pode continuar na biblioteca, mas nÃ£o deve aparecer como parte da mistura final. Salve tambÃ©m a versÃ£o do projeto que corresponde ao arquivo exportado.",
-          "why": "Para uma assinatura sonora, guarde o motivo aprovado e seus limites de uso. NÃ£o chame qualquer efeito baixado de identidade exclusiva da marca. Se quiser exclusividade, isso exige criaÃ§Ã£o e condiÃ§Ãµes prÃ³prias. Neste curso, o kit serve para aprendizagem e montagem de exemplos.",
-          "practice": "ContinuaÃ§Ã£o: aplique a mesma organizaÃ§Ã£o Ã  prÃ³xima peÃ§a e revise os nomes que causaram dÃºvida.",
-          "caution": "OrganizaÃ§Ã£o nÃ£o substitui conferir os direitos de cada novo uso."
+          "concept": "A entrega precisa listar os sons presentes, seus créditos e as alterações. Uma alternativa descartada pode continuar na biblioteca, mas nêo deve aparecer como parte da mistura final. Salve também a versêo do projeto que corresponde ao arquivo exportado.",
+          "why": "Para uma assinatura sonora, guarde o motivo aprovado e seus limites de uso. Nêo chame qualquer efeito baixado de identidade exclusiva da marca. Se quiser exclusividade, isso exige criaçêo e condições próprias. Neste curso, o kit serve para aprendizagem e montagem de exemplos.",
+          "practice": "Continuaçêo: aplique a mesma organizaçêo à próxima peça e revise os nomes que causaram dúvida.",
+          "caution": "Organizaçêo nêo substitui conferir os direitos de cada novo uso."
         },
         {
-          "title": "A comparaÃ§Ã£o precisa mudar uma coisa",
-          "concept": "Salve duas versÃµes da mesma sequÃªncia. Na versÃ£o A, mantenha voz, mÃºsica e ambiente, mas silencie os trÃªs efeitos. Na versÃ£o B, mantenha tambÃ©m xÃ­cara, colher e pÃ¡gina. Preserve os demais nÃ­veis, duraÃ§Ã£o e imagem. Assim, a comparaÃ§Ã£o ajuda a perceber o papel dos efeitos.",
-          "why": "O exemplo sonoro deste curso permite ouvir A e B. Ã‰ uma mistura didÃ¡tica, nÃ£o uma demonstraÃ§Ã£o de desempenho comercial. No seu projeto, vocÃª pode usar um vÃ­deo prÃ³prio ou trÃªs fotos. Se usar fotos, descreva a peÃ§a como montagem de imagens, sem alegar sincronizaÃ§Ã£o de aÃ§Ãµes filmadas.",
-          "practice": "Compare primeiro a clareza da voz e depois a contribuiÃ§Ã£o dos efeitos.",
-          "caution": "NÃ£o compare versÃµes com mÃºsica, duraÃ§Ã£o e voz diferentes e atribua tudo aos efeitos."
+          "title": "A comparaçêo precisa mudar uma coisa",
+          "concept": "Salve duas versões da mesma sequência. Na versêo A, mantenha voz, música e ambiente, mas silencie os três efeitos. Na versêo B, mantenha também xícara, colher e página. Preserve os demais níveis, duraçêo e imagem. Assim, a comparaçêo ajuda a perceber o papel dos efeitos.",
+          "why": "O exemplo sonoro deste curso permite ouvir A e B. �? uma mistura didática, nêo uma demonstraçêo de desempenho comercial. No seu projeto, você pode usar um vídeo próprio ou três fotos. Se usar fotos, descreva a peça como montagem de imagens, sem alegar sincronizaçêo de ações filmadas.",
+          "practice": "Compare primeiro a clareza da voz e depois a contribuiçêo dos efeitos.",
+          "caution": "Nêo compare versões com música, duraçêo e voz diferentes e atribua tudo aos efeitos."
         },
         {
           "title": "Confira os arquivos fora do projeto",
-          "concept": "No CapCut, use Exportar e escolha formato e resoluÃ§Ã£o adequados Ã  sua peÃ§a. Para o exercÃ­cio, mantenha as duas versÃµes com as mesmas configuraÃ§Ãµes. DÃª nomes distintos, espere concluir e abra ambos num reprodutor. Confira comeÃ§o, fim, fala e os trÃªs eventos sonoros.",
-          "why": "Inclua a ficha de fontes e o crÃ©dito da mÃºsica na entrega. Se publicar, revise as condiÃ§Ãµes de cada arquivo no destino escolhido. A publicaÃ§Ã£o Ã© opcional; a conclusÃ£o exige os arquivos reais e sua revisÃ£o. Etapas ausentes continuam pendentes atÃ© serem executadas.",
-          "practice": "ProduÃ§Ã£o adicional necessÃ¡ria: retome qualquer etapa ainda sem arquivo antes de apresentar o projeto como concluÃ­do.",
-          "caution": "Ouvir o exemplo pronto do curso nÃ£o substitui exportar e conferir sua prÃ³pria montagem."
+          "concept": "No CapCut, use Exportar e escolha formato e resoluçêo adequados à sua peça. Para o exercício, mantenha as duas versões com as mesmas configurações. Dê nomes distintos, espere concluir e abra ambos num reprodutor. Confira começo, fim, fala e os três eventos sonoros.",
+          "why": "Inclua a ficha de fontes e o crédito da música na entrega. Se publicar, revise as condições de cada arquivo no destino escolhido. A publicaçêo é opcional; a conclusêo exige os arquivos reais e sua revisêo. Etapas ausentes continuam pendentes até serem executadas.",
+          "practice": "Produçêo adicional necessária: retome qualquer etapa ainda sem arquivo antes de apresentar o projeto como concluído.",
+          "caution": "Ouvir o exemplo pronto do curso nêo substitui exportar e conferir sua própria montagem."
         }
       ]
     }

@@ -1,19 +1,19 @@
 {
   "id": "audio-video-ia-v62",
-  "titulo": "Ãudio que Vende: Voz, MÃºsica e Sound Design v6.2",
-  "titulo_html": "A mensagem <em>tambÃ©m se ouve</em>",
-  "curso_curto": "Ãudio e Sound Design v6.2",
-  "kicker": "Ãudio e Sound Design v6.2 Â· 4 mÃ³dulos Â· 12 aulas",
-  "lead": "Prepare uma voz clara, escolha mÃºsica e efeitos, organize quatro camadas e compare duas versÃµes da sua peÃ§a.",
+  "titulo": "Áudio que Vende: Voz, Música e Sound Design v6.2",
+  "titulo_html": "A mensagem <em>também se ouve</em>",
+  "curso_curto": "Áudio e Sound Design v6.2",
+  "kicker": "Áudio e Sound Design v6.2 · 4 módulos · 12 aulas",
+  "lead": "Prepare uma voz clara, escolha música e efeitos, organize quatro camadas e compare duas versões da sua peça.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "Produtora e livreiro escutam referÃªncias para uma peÃ§a de livraria com cafÃ©.",
-  "rodape": "Ãudio e Sound Design v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "Produtora e livreiro escutam referências para uma peça de livraria com café.",
+  "rodape": "Áudio e Sound Design v6.2 · ARCKH� AI PRO · <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "MÃ³dulo 1 Â· Escutar, planejar e escolher fontes",
-      "resumo": "Defina a funÃ§Ã£o do som, organize quatro camadas e obtenha arquivos que vocÃª pode reutilizar.",
+      "titulo": "Módulo 1 · Escutar, planejar e escolher fontes",
+      "resumo": "Defina a funçêo do som, organize quatro camadas e obtenha arquivos que você pode reutilizar.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 2 Â· Voz e mÃºsica com intenÃ§Ã£o",
-      "resumo": "Produza uma fala curta, corrija frases e escolha mÃºsica que deixe espaÃ§o para a mensagem.",
+      "titulo": "Módulo 2 · Voz e música com intençêo",
+      "resumo": "Produza uma fala curta, corrija frases e escolha música que deixe espaço para a mensagem.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 3 Â· Efeitos, cortes e controle de volume",
-      "resumo": "Sincronize aÃ§Ãµes, teste passagens entre planos e faÃ§a a mÃºsica abrir espaÃ§o para a voz.",
+      "titulo": "Módulo 3 · Efeitos, cortes e controle de volume",
+      "resumo": "Sincronize ações, teste passagens entre planos e faça a música abrir espaço para a voz.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 4 Â· Mistura, biblioteca e entrega",
-      "resumo": "Revise a hierarquia em aparelhos diferentes, organize os arquivos e exporte uma comparaÃ§Ã£o com e sem efeitos.",
+      "titulo": "Módulo 4 · Mistura, biblioteca e entrega",
+      "resumo": "Revise a hierarquia em aparelhos diferentes, organize os arquivos e exporte uma comparaçêo com e sem efeitos.",
       "aulas": [
         10,
         11,

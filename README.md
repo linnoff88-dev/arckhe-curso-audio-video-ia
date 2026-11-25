@@ -1,4 +1,4 @@
-# Ãudio que Vende: Voz, MÃºsica e Sound Design v6.2
+# êÂudio que Vende: Voz, MêÂºsica e Sound Design v6.2
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,17 +6,17 @@
 </div>
 
 
-Curso gratuito com 12 aulas em 4 mÃ³dulos, estilo OSWork v6.2. Reconstruir HTML: `python3 montar.py`.
+Curso gratuito com 12 aulas em 4 mêÂ³dulos, estilo OSWork v6.2. Reconstruir HTML: `python3 montar.py`.
 
-Imagens Codex. Voz sintetizada pelo ARCKHÉVOX/Chatterbox; mÃºsica e efeitos obtidos pelo downloader ARCKHÉVOX. Fontes e licenÃ§as em creditos.html. Arquivos de referÃªncia de voz privados nÃ£o sÃ£o distribuÃ­dos. ComparaÃ§Ã£o sonora A/B gerada localmente, sem alegar execuÃ§Ã£o no CapCut. Estimativa: 4â€“7 horas com produÃ§Ã£o, alÃ©m das filas.
+Imagens Codex. Voz sintetizada pelo ARCKHêVOX/Chatterbox; mêÂºsica e efeitos obtidos pelo downloader ARCKHêVOX. Fontes e licenêÂ§as em creditos.html. Arquivos de referêÂªncia de voz privados nêÂ£o sêÂ£o distribuêÂ­dos. ComparaêÂ§êÂ£o sonora A/B gerada localmente, sem alegar execuêÂ§êÂ£o no CapCut. Estimativa: 4ê¢â¬â7 horas com produêÂ§êÂ£o, alêÂ©m das filas.
 
-## English / EspaÃ±ol
+## English / EspaêÂ±ol
 
-[English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
+[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraÃ§Ãµes originais compartilhadas; progresso e anotaÃ§Ãµes separados por idioma.
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
 
-ApÃ³s montar o portuguÃªs, reaplique os catÃ¡logos salvos:
+ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -24,17 +24,17 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nÃ£o chama modelos nem redes. MudanÃ§as na fonte PT exigem revisar os catÃ¡logos `i18n/`. O motor oficial `assets/curso.js` Ã© preservado; a proteÃ§Ã£o de importaÃ§Ã£o Ã© gerada em `assets/curso-i18n.js` e nas ediÃ§Ãµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
 
-EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o simuladas, nÃ£o testes com alunos reais.
+EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
 
-<!-- ARCKHÉ-backlink:v1 -->
-## Mais no ARCKHÉ AI
+<!-- ARCKHê-backlink:v1 -->
+## Mais no ARCKHê AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/294-audio-que-vende-voz-musica-e-sound-design-v6-2/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/294-audio-que-vende-voz-musica-e-sound-design-v6-2/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+<!-- /ARCKHê-backlink:v1 -->
 
 ---
 
