@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Duda, 31, produtora**, familiarizada com ediêÂ§êÂ£o; **SêÂ©rgio, 56, livreiro**, usuêÂ¡rio de celular, WhatsApp e chat ocasional, iniciante em produêÂ§êÂ£o de êÂ¡udio. Intervalo simulado de 15 minutos. As avaliaêÂ§êÂµes abaixo sêÂ£o inferêÂªncias de leitura, nêÂ£o depoimentos ou observaêÂ§êÂµes de pessoas reais.
 
-EvidêÂªncias: `AGENTS.md`, `context/overview.md`, fontes das aulas 4ê¢â¬â6 em `context/aulas-editoriais.json` e `context/conteudo-base.json`, HTML montado, `creditos.html`, conteêÂºdo e integridade de `assets/kit-audio.zip`, `context/audio-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/curso-audio-video-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
+EvidêÂªncias: `AGENTS.md`, `context/overview.md`, fontes das aulas 4ê¢â¬â6 em `context/aulas-editoriais.json` e `context/conteudo-base.json`, HTML montado, `creditos.html`, conteêÂºdo e integridade de `assets/kit-audio.zip`, `context/audio-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/arckhe-curso-audio-video-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
 
 **Limites:** nêÂ£o ouvi os êÂ¡udios, nêÂ£o usei CapCut/ARCKHêVOX/ElevenLabs/Suno, nêÂ£o realizei teste humano nem medi duraêÂ§êÂ£o das prêÂ¡ticas. O registro de verificaêÂ§êÂ£o declara anêÂ¡lise numêÂ©rica e transcriêÂ§êÂ£o Groq; nêÂ£o o trato como escuta humana ou aprovaêÂ§êÂ£o de qualidade sonora. As capturas mostram controles de êÂ¡udio antes de reproduêÂ§êÂ£o, com 0:00; isso, sozinho, nêÂ£o comprova falha nem reproduêÂ§êÂ£o bem-sucedida.
 

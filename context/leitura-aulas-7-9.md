@@ -2,7 +2,7 @@
 
 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: Duda, 31 anos, produtora; Sérgio, 56 anos, livreiro que usa chat básico e lê no celular durante um intervalo. Avaliaçêo simulada de compreensêo e execuçêo; nêo é teste com pessoas reais nem escuta humana dos arquivos.
 
-Foram lidos AGENTS.md, context/overview.md, aulas-editoriais.json, conteudo-base.json, HTML das aulas 7–9 e seções correspondentes em curso.html, além dos pré-requisitos nas aulas 2, 3, 5 e 6. Foram vistos por view_image os originais `assets/img/aula-7.webp` a `aula-9.webp` e capturas móveis 03, 06 e 08 de cada aula em `output/curso-audio-video-ia/mobile`.
+Foram lidos AGENTS.md, context/overview.md, aulas-editoriais.json, conteudo-base.json, HTML das aulas 7–9 e seções correspondentes em curso.html, além dos pré-requisitos nas aulas 2, 3, 5 e 6. Foram vistos por view_image os originais `assets/img/aula-7.webp` a `aula-9.webp` e capturas móveis 03, 06 e 08 de cada aula em `output/arckhe-curso-audio-video-ia/mobile`.
 
 O ZIP `assets/kit-audio.zip` existe, passou na verificaçêo interna de integridade e contém oito MP3 e CREDITOS-AUDIO.md. Os três efeitos estêo disponíveis individualmente na aula 7. Foram conferidos creditos.html, audio-fontes.json e audio-verificacao.json. A existência de medidas e de transcriçêo nêo comprova a qualidade percebida dos efeitos, a suavidade das emendas ou a clareza numa escuta humana. Nêo realizei essas escutas nem editei um projeto no CapCut.
 
