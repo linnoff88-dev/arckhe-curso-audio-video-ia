@@ -8,7 +8,7 @@ Carefree ê¢â¬â Kevin MacLeod (incompetech.com). LicenêÂ§a CC BY 
 - papel.mp3: Paper, de Breviceps. Fonte: https://freesound.org/people/Breviceps/sounds/447932/. LicenêÂ§a: CC0, https://creativecommons.org/publicdomain/zero/1.0/. AlteraêÂ§êÂµes: PrêÂ©via MP3 com compressêÂ£o e ajuste de nêÂ­vel; na mistura, ajuste de nêÂ­vel e posiêÂ§êÂ£o.
 - ambiente.mp3: room tone_M24, de pushkin. Fonte: https://freesound.org/people/pushkin/sounds/146435/. LicenêÂ§a: CC0, https://creativecommons.org/publicdomain/zero/1.0/. AlteraêÂ§êÂµes: PrêÂ©via MP3 com ajuste de nêÂ­vel, recorte de 20 segundos; na mistura, nêÂ­vel e fades.
 
-voz.mp3: texto autoral do curso, sintetizado pelo ARCKHêVOX com Chatterbox em portuguêÂªs. Autorizamos reutilizar esta narraêÂ§êÂ£o nos exercêÂ­cios e peêÂ§as; nêÂ£o distribuêÂ­mos a referêÂªncia privada de voz. A voz recebeu compressêÂ£o e ajuste de nêÂ­vel. A fala êÂ© sintêÂ©tica e nêÂ£o êÂ© depoimento real.
+voz.mp3: texto autoral do curso, sintetizado pelo ARCKHÉVOX com Chatterbox em portuguêÂªs. Autorizamos reutilizar esta narraêÂ§êÂ£o nos exercêÂ­cios e peêÂ§as; nêÂ£o distribuêÂ­mos a referêÂªncia privada de voz. A voz recebeu compressêÂ£o e ajuste de nêÂ­vel. A fala êÂ© sintêÂ©tica e nêÂ£o êÂ© depoimento real.
 
 comparacao-a.mp3 e comparacao-b.mp3: misturas didêÂ¡ticas locais com as fontes acima. A tem voz, mêÂºsica e ambiente. B acrescenta trêÂªs efeitos. Preserve o crêÂ©dito da mêÂºsica quando reutilizar as misturas.
 

@@ -59,7 +59,7 @@ Abri estruturalmente assets/kit-audio.zip, li CREDITOS-AUDIO.md dentro dele, cre
 
 ## Aula 3 ê¢â¬â Monte um kit com origem e licenêÂ§a registradas
 
-**Duda: 9/10. SêÂ©rgio: 9/10. Nota: 9/10.** A ficha pode ser preenchida a partir dos crêÂ©ditos concretos do kit, sem acesso ao ARCKHêVOX.
+**Duda: 9/10. SêÂ©rgio: 9/10. Nota: 9/10.** A ficha pode ser preenchida a partir dos crêÂ©ditos concretos do kit, sem acesso ao ARCKHÉVOX.
 
 ### Step 1 ê¢â¬â PermissêÂ£o junto do arquivo
 
@@ -69,8 +69,8 @@ Abri estruturalmente assets/kit-audio.zip, li CREDITOS-AUDIO.md dentro dele, cre
 
 ### Step 2 ê¢â¬â Caminho disponêÂ­vel
 
-- **Duda, cinco segundos:** a ficha identifica mêÂºsica, efeitos e origem. O texto explica que ARCKHêVOX depende de acesso êÂ  instêÂ¢ncia e oferece kit como alternativa concreta. NêÂ£o travo. Pularia detalhes do downloader, pois os arquivos jêÂ¡ estêÂ£o disponêÂ­veis.
-- **SêÂ©rgio, cinco segundos:** nêÂ£o preciso encontrar um cadastro pêÂºblico de ARCKHêVOX. Posso baixar o kit e consultar os crêÂ©ditos. NêÂ£o travo. Pularia a observaêÂ§êÂ£o sobre quatro êÂ¡udios privados do acervo: êÂ© informaêÂ§êÂ£o de produêÂ§êÂ£o do curso e nêÂ£o orienta minha atividade.
+- **Duda, cinco segundos:** a ficha identifica mêÂºsica, efeitos e origem. O texto explica que ARCKHÉVOX depende de acesso êÂ  instêÂ¢ncia e oferece kit como alternativa concreta. NêÂ£o travo. Pularia detalhes do downloader, pois os arquivos jêÂ¡ estêÂ£o disponêÂ­veis.
+- **SêÂ©rgio, cinco segundos:** nêÂ£o preciso encontrar um cadastro pêÂºblico de ARCKHÉVOX. Posso baixar o kit e consultar os crêÂ©ditos. NêÂ£o travo. Pularia a observaêÂ§êÂ£o sobre quatro êÂ¡udios privados do acervo: êÂ© informaêÂ§êÂ£o de produêÂ§êÂ£o do curso e nêÂ£o orienta minha atividade.
 - **Melhoria pequena:** deslocar a menêÂ§êÂ£o ao acervo privado para documentaêÂ§êÂ£o têÂ©cnica. O texto do aluno ficaria mais focado em obter e registrar seus arquivos.
 
 ### Step 3 ê¢â¬â ConferêÂªncia

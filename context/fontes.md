@@ -10,4 +10,4 @@
 - Creative Commons: CC0: https://creativecommons.org/publicdomain/zero/1.0/
 - CrêÂ©ditos e fontes do kit de êÂ¡udio: creditos.html
 
-ARCKHêVOX consultado localmente em CLAUDE.md, tts_direct.py e baixar_v1.py. NêÂ£o se presume instêÂ¢ncia pêÂºblica acessêÂ­vel a qualquer aluno. Suno tem regras de download atualizadas em setembro; o curso orienta conferir condiêÂ§êÂ£o aplicêÂ¡vel sem generalizar regras antigas.
+ARCKHÉVOX consultado localmente em CLAUDE.md, tts_direct.py e baixar_v1.py. NêÂ£o se presume instêÂ¢ncia pêÂºblica acessêÂ­vel a qualquer aluno. Suno tem regras de download atualizadas em setembro; o curso orienta conferir condiêÂ§êÂ£o aplicêÂ¡vel sem generalizar regras antigas.

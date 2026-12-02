@@ -8,7 +8,7 @@ Carefree ê¢â¬â Kevin MacLeod (incompetech.com). Licencia CC BY 4.0: h
 - papel.mp3: Paper, de Breviceps. Fuente: https://freesound.org/people/Breviceps/sounds/447932/. Licencia: CC0, https://creativecommons.org/publicdomain/zero/1.0/. Cambios: vista previa MP3 comprimida con ajuste de nivel; en la mezcla, ajuste de nivel y posiciêÂ³n.
 - ambiente.mp3: room tone_M24, de pushkin. Fuente: https://freesound.org/people/pushkin/sounds/146435/. Licencia: CC0, https://creativecommons.org/publicdomain/zero/1.0/. Cambios: vista previa MP3 con ajuste de nivel y recorte de 20 segundos; en la mezcla, nivel y fades.
 
-voz.mp3: texto original del curso, sintetizado en portuguêÂ©s por ARCKHêVOX con Chatterbox. Se autoriza reutilizar esta narraciêÂ³n en ejercicios y piezas; no se distribuye la referencia privada de voz. La voz recibiêÂ³ compresiêÂ³n y ajuste de nivel. Es una voz sintêÂ©tica, no un testimonio real.
+voz.mp3: texto original del curso, sintetizado en portuguêÂ©s por ARCKHÉVOX con Chatterbox. Se autoriza reutilizar esta narraciêÂ³n en ejercicios y piezas; no se distribuye la referencia privada de voz. La voz recibiêÂ³ compresiêÂ³n y ajuste de nivel. Es una voz sintêÂ©tica, no un testimonio real.
 
 comparacao-a.mp3 y comparacao-b.mp3: mezclas didêÂ¡cticas locales con las fuentes anteriores. A contiene voz, mêÂºsica y ambiente. B agrega tres efectos. Conserva el crêÂ©dito de la mêÂºsica al reutilizar las mezclas.
 
