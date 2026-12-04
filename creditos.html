@@ -1,33 +1,73 @@
-<!DOCTYPE html>
-
-<html lang="pt-BR"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Créditos do kit de áudio</title><link href="assets/aula.css" rel="stylesheet"/><link data-nome="Português" href="creditos.html" hreflang="pt-BR" rel="alternate"/><link data-nome="English" href="en/creditos.html" hreflang="en" rel="alternate"/><link data-nome="Español" href="es/creditos.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head><body><main class="wrap" style="padding:30px 20px;overflow-wrap:anywhere"><p><a href="curso.html#aula-3">Voltar à aula 3</a> · <a href="landing.html">Sobre o curso</a></p><h1>Créditos e arquivos do kit</h1><p>Arquivos obtidos pelo downloader ARCKHÉVOX em 25/09/2026. A música exige atribuição; os efeitos indicados estão sob CC0. Preserve a origem e descreva suas alterações.</p><h2>Crédito da música para copiar</h2><p>Carefree — Kevin MacLeod (incompetech.com). Licença CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Trecho editado, com recorte, ajuste de volume e fades.</p><section><h2>Carefree</h2><p>musica.mp3 · Kevin MacLeod · <a href="https://incompetech.com/music/royalty-free/index.html?gt=&amp;isrc=USUAN1400037">fonte</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><p>Recorte inicial de 20 segundos e conversão MP3. Nas misturas: alteração de nível e fades.</p></section><section><h2>cup on table.wav</h2><p>xicara.mp3 · atlaslives · <a href="https://freesound.org/people/atlaslives/sounds/96185/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>Cup Stir Making Tea.wav</h2><p>colher.mp3 · Glitchedtones · <a href="https://freesound.org/people/Glitchedtones/sounds/322393/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>Paper</h2><p>papel.mp3 · Breviceps · <a href="https://freesound.org/people/Breviceps/sounds/447932/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>room tone_M24</h2><p>ambiente.mp3 · pushkin · <a href="https://freesound.org/people/pushkin/sounds/146435/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com ajuste de nível, recorte de 20 segundos; na mistura, nível e fades.</p></section><section><h2>Voz e comparação</h2><p>A narração foi sintetizada em português pelo ARCKHÉVOX com Chatterbox. A voz recebeu compressão e ajuste de nível. É uma fala fictícia, não depoimento. Você pode reutilizar a narração nos exercícios e peças. A referência de voz não é distribuída.</p><p>Transcrição: Entre uma página e outra, faça uma pausa. Aqui, você encontra café e boas histórias. Escolha seu próximo capítulo.</p><p>A e B são misturas didáticas feitas localmente. A contém voz, música e ambiente; B acrescenta xícara, colher e página. Elas não são exportações demonstradas no CapCut. Preserve o crédito da música ao reutilizar.</p><p><a download="" href="assets/kit-audio.zip">Baixar kit completo</a> · <a href="CREDITOS-AUDIO.md">Créditos em texto</a></p></section></main><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a aria-current="page" href="creditos.html">Português</a><a href="en/creditos.html">English</a><a href="es/creditos.html">Español</a></nav></body></html>
+<!DOCTYPE html> <html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><title>Créditos do kit de áudio</title><link href="assets/aula.css" rel="stylesheet"><link data-nome="Português" href="creditos.html" hreflang="pt-BR" rel="alternate"><link data-nome="English" href="en/creditos.html" hreflang="en" rel="alternate"><link data-nome="Español" href="es/creditos.html" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}</style> </head><body><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div><main class="wrap" style="padding:30px 20px;overflow-wrap:anywhere"><p><a href="curso.html#aula-3">Voltar à aula 3</a> · <a href="landing.html">Sobre o curso</a></p><h1>Créditos e arquivos do kit</h1><p>Arquivos obtidos pelo downloader ARCKHÉVOX em 25/09/2026. A música exige atribuição; os efeitos indicados estão sob CC0. Preserve a origem e descreva suas alterações.</p><h2>Crédito da música para copiar</h2><p>Carefree — Kevin MacLeod (incompetech.com). Licença CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Trecho editado, com recorte, ajuste de volume e fades.</p><section><h2>Carefree</h2><p>musica.mp3 · Kevin MacLeod · <a href="https://incompetech.com/music/royalty-free/index.html?gt=&amp;isrc=USUAN1400037">fonte</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><p>Recorte inicial de 20 segundos e conversão MP3. Nas misturas: alteração de nível e fades.</p></section><section><h2>cup on table.wav</h2><p>xicara.mp3 · atlaslives · <a href="https://freesound.org/people/atlaslives/sounds/96185/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>Cup Stir Making Tea.wav</h2><p>colher.mp3 · Glitchedtones · <a href="https://freesound.org/people/Glitchedtones/sounds/322393/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>Paper</h2><p>papel.mp3 · Breviceps · <a href="https://freesound.org/people/Breviceps/sounds/447932/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com compressão e ajuste de nível; na mistura, ajuste de nível e posição.</p></section><section><h2>room tone_M24</h2><p>ambiente.mp3 · pushkin · <a href="https://freesound.org/people/pushkin/sounds/146435/">fonte</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p><p>Prévia MP3 com ajuste de nível, recorte de 20 segundos; na mistura, nível e fades.</p></section><section><h2>Voz e comparação</h2><p>A narração foi sintetizada em português pelo ARCKHÉVOX com Chatterbox. A voz recebeu compressão e ajuste de nível. É uma fala fictícia, não depoimento. Você pode reutilizar a narração nos exercícios e peças. A referência de voz não é distribuída.</p><p>Transcrição: Entre uma página e outra, faça uma pausa. Aqui, você encontra café e boas histórias. Escolha seu próximo capítulo.</p><p>A e B são misturas didáticas feitas localmente. A contém voz, música e ambiente; B acrescenta xícara, colher e página. Elas não são exportações demonstradas no CapCut. Preserve o crédito da música ao reutilizar.</p><p><a download="" href="assets/kit-audio.zip">Baixar kit completo</a> · <a href="CREDITOS-AUDIO.md">Créditos em texto</a></p></section></main><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a aria-current="page" href="creditos.html">Português</a><a href="en/creditos.html">English</a><a href="es/creditos.html">Español</a></nav><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
