@@ -1,107 +1,107 @@
-# Leitura simulada ê¢â¬â êÂudio e Sound Design, aulas 1ê¢â¬â3
+# Leitura simulada — Áudio e Sound Design, aulas 1–3
 
-Data: 25/09/2026. Personas: Duda, 31, produtora; SêÂ©rgio, 56, livreiro, usuêÂ¡rio de celular e chat, sem formaêÂ§êÂ£o em ediêÂ§êÂ£o. MêÂ©todo TESTE-HUMANO.md da skill v6. Li AGENTS.md, overview, os registros 1ê¢â¬â3 de aulas-editoriais.json, os seis têÂ³picos correspondentes de conteudo-base.json e o HTML montado. Vi as trêÂªs imagens nativas e as capturas mobile 03, 04, 05, 06, 08 e 09 de cada aula, em 390 px.
+Data: 25/09/2026. Personas: Duda, 31, produtora; Sérgio, 56, livreiro, usuário de celular e chat, sem formação em edição. Método TESTE-HUMANO.md da skill v6. Li AGENTS.md, overview, os registros 1–3 de aulas-editoriais.json, os seis tópicos correspondentes de conteudo-base.json e o HTML montado. Vi as três imagens nativas e as capturas mobile 03, 04, 05, 06, 08 e 09 de cada aula, em 390 px.
 
-Abri estruturalmente assets/kit-audio.zip, li CREDITOS-AUDIO.md dentro dele, creditos.html e audio-verificacao.json. NêÂ£o executei audiêÂ§êÂ£o humana, mixagem nem testes com alunos. Dados numêÂ©ricos e transcriêÂ§êÂ£o sêÂ£o evidêÂªncias documentais: nêÂ£o comprovam naturalidade, emoêÂ§êÂ£o ou clareza percebida. SêÂ³ este relatêÂ³rio foi escrito.
+Abri estruturalmente assets/kit-audio.zip, li CREDITOS-AUDIO.md dentro dele, creditos.html e audio-verificacao.json. Não executei audição humana, mixagem nem testes com alunos. Dados numéricos e transcrição são evidências documentais: não comprovam naturalidade, emoção ou clareza percebida. Só este relatório foi escrito.
 
-## Aula 1 ê¢â¬â Desenhe a emoêÂ§êÂ£o em quatro momentos
+## Aula 1 — Desenhe a emoção em quatro momentos
 
-**Duda: 9/10. SêÂ©rgio: 9/10. Nota: 9/10.** êâ° possêÂ­vel criar o mapa antes de abrir um editor ou buscar êÂ¡udio.
+**Duda: 9/10. Sérgio: 9/10. Nota: 9/10.** É possível criar o mapa antes de abrir um editor ou buscar áudio.
 
-### Step 1 ê¢â¬â Som e atenêÂ§êÂ£o
+### Step 1 — Som e atenção
 
-- **Duda, cinco segundos:** o comparativo troca mêÂºsica escolhida por aparêÂªncia profissional por uma intenêÂ§êÂ£o definida. Entendo a funêÂ§êÂ£o narrativa do som. NêÂ£o travo. Pularia o exemplo de Duda depois de reconhecer o objetivo da peêÂ§a.
-- **SêÂ©rgio, cinco segundos:** entendo ê¢â¬Åacolhedor e compreensêÂ­velê¢â¬Â como critêÂ©rio, em vez de som alto. O corpo explica entrada, desenvolvimento, destaque e saêÂ­da. NêÂ£o travo. Pularia procurar uma mêÂºsica antes de terminar o mapa.
-- **Melhoria pequena:** o comentêÂ¡rio genêÂ©rico dos cartêÂµes poderia explicar que falta ligaêÂ§êÂ£o entre a mêÂºsica e a intenêÂ§êÂ£o, em vez de dizer apenas que faltam limites observêÂ¡veis.
+- **Duda, cinco segundos:** o comparativo troca música escolhida por aparência profissional por uma intenção definida. Entendo a função narrativa do som. Não travo. Pularia o exemplo de Duda depois de reconhecer o objetivo da peça.
+- **Sérgio, cinco segundos:** entendo “acolhedor e compreensível” como critério, em vez de som alto. O corpo explica entrada, desenvolvimento, destaque e saída. Não travo. Pularia procurar uma música antes de terminar o mapa.
+- **Melhoria pequena:** o comentário genérico dos cartões poderia explicar que falta ligação entre a música e a intenção, em vez de dizer apenas que faltam limites observáveis.
 
-### Step 2 ê¢â¬â Contraste
+### Step 2 — Contraste
 
-- **Duda, cinco segundos:** a ficha aponta entrada, destaque e saêÂ­da. O texto explica funêÂ§êÂ£o de pausa, ambiente e efeito, sem afirmar reaêÂ§êÂ£o universal. NêÂ£o travo. Pularia testar todos os gêÂªneros; faria duas opêÂ§êÂµes orientadas pela mensagem.
-- **SêÂ©rgio, cinco segundos:** entendo que a fala precisa de espaêÂ§o e que som contêÂ­nuo nêÂ£o deve disputar com ela. ê¢â¬ÅAssinatura sonoraê¢â¬Â êÂ© definida como motivo curto reconhecêÂ­vel. NêÂ£o travo. Pularia esse conceito na primeira peêÂ§a e manteria a voz clara.
-- **Melhoria concreta:** a ficha e a cola têÂªm trêÂªs linhas, omitindo desenvolvimento, embora o têÂ­tulo e o modelo prêÂ¡tico tenham quatro momentos. Acrescentar a quarta funêÂ§êÂ£o ao resumo evitaria a deduêÂ§êÂ£o. O corpo e o molde completo jêÂ¡ preservam as quatro, portanto nêÂ£o impede executar.
+- **Duda, cinco segundos:** a ficha aponta entrada, destaque e saída. O texto explica função de pausa, ambiente e efeito, sem afirmar reação universal. Não travo. Pularia testar todos os gêneros; faria duas opções orientadas pela mensagem.
+- **Sérgio, cinco segundos:** entendo que a fala precisa de espaço e que som contínuo não deve disputar com ela. “Assinatura sonora” é definida como motivo curto reconhecível. Não travo. Pularia esse conceito na primeira peça e manteria a voz clara.
+- **Melhoria concreta:** a ficha e a cola têm três linhas, omitindo desenvolvimento, embora o título e o modelo prático tenham quatro momentos. Acrescentar a quarta função ao resumo evitaria a dedução. O corpo e o molde completo já preservam as quatro, portanto não impede executar.
 
-### Step 3 ê¢â¬â ConferêÂªncia
+### Step 3 — Conferência
 
-- **Duda, cinco segundos:** pessoas com fones e quatro cartêÂµes sugerem escolha/planejamento. A legenda nêÂ£o apresenta estudo de pêÂºblico nem comprova emoêÂ§êÂ£o. NêÂ£o travo. Pularia tentar ler uma decisêÂ£o sonora nos cartêÂµes vazios.
-- **SêÂ©rgio, cinco segundos:** vejo que vou planejar uma sequêÂªncia. A imagem nêÂ£o me permite ouvir o exemplo, e a tarefa ainda nêÂ£o exige escolher arquivo. NêÂ£o travo. Pularia o cartêÂ£o que repete a saêÂ­da.
+- **Duda, cinco segundos:** pessoas com fones e quatro cartões sugerem escolha/planejamento. A legenda não apresenta estudo de público nem comprova emoção. Não travo. Pularia tentar ler uma decisão sonora nos cartões vazios.
+- **Sérgio, cinco segundos:** vejo que vou planejar uma sequência. A imagem não me permite ouvir o exemplo, e a tarefa ainda não exige escolher arquivo. Não travo. Pularia o cartão que repete a saída.
 
-**PrêÂ¡tica:** vêÂ­deo prêÂ³prio de aproximadamente vinte segundos ou trêÂªs fotos; mapa de quatro intervalos que somam vinte segundos; uma intenêÂ§êÂ£o por momento e sons desejados/evitados. TrêÂªs imagens podem sustentar quatro funêÂ§êÂµes sonoras; nêÂ£o êÂ© exigido um corte de imagem por funêÂ§êÂ£o. Uma frase explicitando isso facilitaria para SêÂ©rgio.
+**Prática:** vídeo próprio de aproximadamente vinte segundos ou três fotos; mapa de quatro intervalos que somam vinte segundos; uma intenção por momento e sons desejados/evitados. Três imagens podem sustentar quatro funções sonoras; não é exigido um corte de imagem por função. Uma frase explicitando isso facilitaria para Sérgio.
 
-**Promessa:** planejar sequêÂªncia sonora êÂ© atendido. O arquivo resultante êÂ© um mapa, nêÂ£o uma montagem ou prova de reaêÂ§êÂ£o do pêÂºblico. NêÂ£o exige acesso pago.
+**Promessa:** planejar sequência sonora é atendido. O arquivo resultante é um mapa, não uma montagem ou prova de reação do público. Não exige acesso pago.
 
-**Uma melhoria principal:** incluir desenvolvimento na ficha/cola para que a visêÂ£o rêÂ¡pida preserve os quatro momentos.
+**Uma melhoria principal:** incluir desenvolvimento na ficha/cola para que a visão rápida preserve os quatro momentos.
 
-## Aula 2 ê¢â¬â Separe voz, mêÂºsica, efeitos e ambiente
+## Aula 2 — Separe voz, música, efeitos e ambiente
 
-**Duda: 9/10. SêÂ©rgio: 8,5/10. Nota: 8,5/10.** O conceito êÂ© executêÂ¡vel, mas a atividade precisa distinguir as fontes isoladas das misturas prontas incluêÂ­das no ZIP.
+**Duda: 9/10. Sérgio: 8,5/10. Nota: 8,5/10.** O conceito é executável, mas a atividade precisa distinguir as fontes isoladas das misturas prontas incluídas no ZIP.
 
-### Step 1 ê¢â¬â Quatro camadas
+### Step 1 — Quatro camadas
 
-- **Duda, cinco segundos:** o comparativo recomenda ouvir voz e adicionar uma camada por vez. O texto distingue funêÂ§êÂ£o de voz, mêÂºsica, efeitos e ambiente, admitindo sobreposiêÂ§êÂ£o de papêÂ©is. NêÂ£o travo. Pularia usar todos os sons simultaneamente sêÂ³ para preencher quatro camadas.
-- **SêÂ©rgio, cinco segundos:** reconheêÂ§o xêÂ­cara, colher e pêÂ¡gina como aêÂ§êÂµes pontuais e sala como fundo. O link do kit permite comeêÂ§ar sem gravar tudo. NêÂ£o travo no conceito. Pularia procurar biblioteca externa antes de conhecer o material oferecido.
-- **Trava concreta do material:** o aviso descreve seis fontes ê¢â¬â voz, mêÂºsica, trêÂªs efeitos e ambiente ê¢â¬â mas o ZIP contêÂ©m tambêÂ©m comparacao-a.mp3 e comparacao-b.mp3. NêÂ£o sêÂ£o fontes isoladas. A aula manda colocar ê¢â¬Åcada arquivoê¢â¬Â numa das quatro pastas, sem dizer o que fazer com esses dois. Para SêÂ©rgio, a pergunta seria ê¢â¬Åa comparaêÂ§êÂ£o vai em voz ou mêÂºsica?ê¢â¬Â. êâ° uma dêÂºvida provocada pelo pacote real, nêÂ£o hipotêÂ©tica.
+- **Duda, cinco segundos:** o comparativo recomenda ouvir voz e adicionar uma camada por vez. O texto distingue função de voz, música, efeitos e ambiente, admitindo sobreposição de papéis. Não travo. Pularia usar todos os sons simultaneamente só para preencher quatro camadas.
+- **Sérgio, cinco segundos:** reconheço xícara, colher e página como ações pontuais e sala como fundo. O link do kit permite começar sem gravar tudo. Não travo no conceito. Pularia procurar biblioteca externa antes de conhecer o material oferecido.
+- **Trava concreta do material:** o aviso descreve seis fontes — voz, música, três efeitos e ambiente — mas o ZIP contém também comparacao-a.mp3 e comparacao-b.mp3. Não são fontes isoladas. A aula manda colocar “cada arquivo” numa das quatro pastas, sem dizer o que fazer com esses dois. Para Sérgio, a pergunta seria “a comparação vai em voz ou música?”. É uma dúvida provocada pelo pacote real, não hipotética.
 
-### Step 2 ê¢â¬â Hierarquia
+### Step 2 — Hierarquia
 
-- **Duda, cinco segundos:** a ficha registra voz, mêÂºsica, efeitos/ambiente; o texto permite silenciar para descobrir quem encobre a palavra. NêÂ£o travo. Pularia aumentar o volume geral sem identificar a camada responsêÂ¡vel.
-- **SêÂ©rgio, cinco segundos:** entendo que devo testar a voz sozinha. Se usar uma mistura pronta do kit como se fosse fonte, porêÂ©m, nêÂ£o conseguirei isolar a voz e o aprendizado fica confuso. Essa êÂ© a consequêÂªncia da classificaêÂ§êÂ£o nêÂ£o esclarecida. Pularia mexer no editor enquanto estiver apenas separando os arquivos.
+- **Duda, cinco segundos:** a ficha registra voz, música, efeitos/ambiente; o texto permite silenciar para descobrir quem encobre a palavra. Não travo. Pularia aumentar o volume geral sem identificar a camada responsável.
+- **Sérgio, cinco segundos:** entendo que devo testar a voz sozinha. Se usar uma mistura pronta do kit como se fosse fonte, porém, não conseguirei isolar a voz e o aprendizado fica confuso. Essa é a consequência da classificação não esclarecida. Pularia mexer no editor enquanto estiver apenas separando os arquivos.
 
-### Step 3 ê¢â¬â ConferêÂªncia
+### Step 3 — Conferência
 
-- **Duda, cinco segundos:** microfone, instrumento, xêÂ­cara e janela sêÂ£o metêÂ¡foras das quatro funêÂ§êÂµes. A legenda afirma que nêÂ£o sêÂ£o equipamentos necessêÂ¡rios. NêÂ£o travo. Pularia copiar a aparelhagem da imagem.
-- **SêÂ©rgio, cinco segundos:** reconheêÂ§o fala, mêÂºsica, aêÂ§êÂ£o e espaêÂ§o. O quiz propêÂµe voz isolada e mêÂºsica reduzida, coerente com o texto. NêÂ£o travo na figura. Pularia o cartêÂ£o que apenas repete efeitos e ambiente.
+- **Duda, cinco segundos:** microfone, instrumento, xícara e janela são metáforas das quatro funções. A legenda afirma que não são equipamentos necessários. Não travo. Pularia copiar a aparelhagem da imagem.
+- **Sérgio, cinco segundos:** reconheço fala, música, ação e espaço. O quiz propõe voz isolada e música reduzida, coerente com o texto. Não travo na figura. Pularia o cartão que apenas repete efeitos e ambiente.
 
-**PrêÂ¡tica:** o kit existe e êÂ© um ZIP vêÂ¡lido, com pasta audio/ e crêÂ©ditos. A organizaêÂ§êÂ£o das seis fontes êÂ© possêÂ­vel sem serviêÂ§o externo. Para completar de verdade, o aluno precisa ouvir seus arquivos e descrever funêÂ§êÂ£o; a presente revisêÂ£o nêÂ£o substitui essa escuta.
+**Prática:** o kit existe e é um ZIP válido, com pasta audio/ e créditos. A organização das seis fontes é possível sem serviço externo. Para completar de verdade, o aluno precisa ouvir seus arquivos e descrever função; a presente revisão não substitui essa escuta.
 
-**CorreêÂ§êÂ£o mêÂ­nima prioritêÂ¡ria:** ê¢â¬ÅExtraia o ZIP no aplicativo de arquivos. Nesta prêÂ¡tica, use voz.mp3, musica.mp3, xicara.mp3, colher.mp3, papel.mp3 e ambiente.mp3. Guarde comparacao-a.mp3 e comparacao-b.mp3 separadas como demonstraêÂ§êÂµes; sêÂ£o misturas prontas, nêÂ£o camadas isoladas.ê¢â¬Â Adaptar o primeiro/segundo item do checklist para essa seleêÂ§êÂ£o. Uma orientaêÂ§êÂ£o curta de extraêÂ§êÂ£o evita que o iniciante tente organizar arquivos sem abrir o pacote.
+**Correção mínima prioritária:** “Extraia o ZIP no aplicativo de arquivos. Nesta prática, use voz.mp3, musica.mp3, xicara.mp3, colher.mp3, papel.mp3 e ambiente.mp3. Guarde comparacao-a.mp3 e comparacao-b.mp3 separadas como demonstrações; são misturas prontas, não camadas isoladas.” Adaptar o primeiro/segundo item do checklist para essa seleção. Uma orientação curta de extração evita que o iniciante tente organizar arquivos sem abrir o pacote.
 
-**Promessa:** distribuir sons em quatro funêÂ§êÂµes êÂ© atendida para as fontes; a orientaêÂ§êÂ£o sobre os dois arquivos extras precisa entrar antes da conclusêÂ£o. O texto nêÂ£o pede gerar êÂ¡udio nesta aula.
+**Promessa:** distribuir sons em quatro funções é atendida para as fontes; a orientação sobre os dois arquivos extras precisa entrar antes da conclusão. O texto não pede gerar áudio nesta aula.
 
-## Aula 3 ê¢â¬â Monte um kit com origem e licenêÂ§a registradas
+## Aula 3 — Monte um kit com origem e licença registradas
 
-**Duda: 9/10. SêÂ©rgio: 9/10. Nota: 9/10.** A ficha pode ser preenchida a partir dos crêÂ©ditos concretos do kit, sem acesso ao ARCKHÉVOX.
+**Duda: 9/10. Sérgio: 9/10. Nota: 9/10.** A ficha pode ser preenchida a partir dos créditos concretos do kit, sem acesso ao ARCKHÉ AIVOX.
 
-### Step 1 ê¢â¬â PermissêÂ£o junto do arquivo
+### Step 1 — Permissão junto do arquivo
 
-- **Duda, cinco segundos:** o comparativo substitui nomes genêÂ©ricos por nome/autor/fonte/licenêÂ§a/alteraêÂ§êÂµes. Sei que a documentaêÂ§êÂ£o acompanha a entrega. NêÂ£o travo. Pularia criar cadastro em outra biblioteca para este exercêÂ­cio.
-- **SêÂ©rgio, cinco segundos:** entendo que baixar um MP3 nêÂ£o resolve sozinho como posso reutilizêÂ¡-lo. O texto manda consultar uso pretendido e o kit oferece informaêÂ§êÂµes preenchidas. NêÂ£o travo. Pularia interpretar sozinho condiêÂ§êÂµes de um arquivo sem origem e marcaria pendente, como orientado.
-- **VerificaêÂ§êÂ£o documental:** creditos.html fornece crêÂ©dito copiêÂ¡vel de Carefree, nomes de autores, fontes, links de licenêÂ§a e alteraêÂ§êÂµes dos arquivos de mêÂºsica/efeitos/ambiente. O texto dentro do ZIP preserva os mesmos registros. NêÂ£o fiz uma nova auditoria jurêÂ­dica das fontes externas.
+- **Duda, cinco segundos:** o comparativo substitui nomes genéricos por nome/autor/fonte/licença/alterações. Sei que a documentação acompanha a entrega. Não travo. Pularia criar cadastro em outra biblioteca para este exercício.
+- **Sérgio, cinco segundos:** entendo que baixar um MP3 não resolve sozinho como posso reutilizá-lo. O texto manda consultar uso pretendido e o kit oferece informações preenchidas. Não travo. Pularia interpretar sozinho condições de um arquivo sem origem e marcaria pendente, como orientado.
+- **Verificação documental:** creditos.html fornece crédito copiável de Carefree, nomes de autores, fontes, links de licença e alterações dos arquivos de música/efeitos/ambiente. O texto dentro do ZIP preserva os mesmos registros. Não fiz uma nova auditoria jurídica das fontes externas.
 
-### Step 2 ê¢â¬â Caminho disponêÂ­vel
+### Step 2 — Caminho disponível
 
-- **Duda, cinco segundos:** a ficha identifica mêÂºsica, efeitos e origem. O texto explica que ARCKHÉVOX depende de acesso êÂ  instêÂ¢ncia e oferece kit como alternativa concreta. NêÂ£o travo. Pularia detalhes do downloader, pois os arquivos jêÂ¡ estêÂ£o disponêÂ­veis.
-- **SêÂ©rgio, cinco segundos:** nêÂ£o preciso encontrar um cadastro pêÂºblico de ARCKHÉVOX. Posso baixar o kit e consultar os crêÂ©ditos. NêÂ£o travo. Pularia a observaêÂ§êÂ£o sobre quatro êÂ¡udios privados do acervo: êÂ© informaêÂ§êÂ£o de produêÂ§êÂ£o do curso e nêÂ£o orienta minha atividade.
-- **Melhoria pequena:** deslocar a menêÂ§êÂ£o ao acervo privado para documentaêÂ§êÂ£o têÂ©cnica. O texto do aluno ficaria mais focado em obter e registrar seus arquivos.
+- **Duda, cinco segundos:** a ficha identifica música, efeitos e origem. O texto explica que ARCKHÉ AIVOX depende de acesso à instância e oferece kit como alternativa concreta. Não travo. Pularia detalhes do downloader, pois os arquivos já estão disponíveis.
+- **Sérgio, cinco segundos:** não preciso encontrar um cadastro público de ARCKHÉ AIVOX. Posso baixar o kit e consultar os créditos. Não travo. Pularia a observação sobre quatro áudios privados do acervo: é informação de produção do curso e não orienta minha atividade.
+- **Melhoria pequena:** deslocar a menção ao acervo privado para documentação técnica. O texto do aluno ficaria mais focado em obter e registrar seus arquivos.
 
-### Step 3 ê¢â¬â ConferêÂªncia
+### Step 3 — Conferência
 
-- **Duda, cinco segundos:** fichas anexadas a representaêÂ§êÂµes de sons sugerem registro de origem. A tela de ondas nêÂ£o êÂ© demonstrada como serviêÂ§o real, conforme legenda. NêÂ£o travo. Pularia atribuir licenêÂ§a a partir da figura.
-- **SêÂ©rgio, cinco segundos:** vejo que preciso associar uma ficha a cada arquivo. Os cartêÂµes vazios nêÂ£o sêÂ£o comprovantes reais; os crêÂ©ditos acessêÂ­veis êÂ© que fornecem os dados. NêÂ£o travo. Pularia tentar tocar os cartêÂµes da ilustraêÂ§êÂ£o esperando baixar os sons.
+- **Duda, cinco segundos:** fichas anexadas a representações de sons sugerem registro de origem. A tela de ondas não é demonstrada como serviço real, conforme legenda. Não travo. Pularia atribuir licença a partir da figura.
+- **Sérgio, cinco segundos:** vejo que preciso associar uma ficha a cada arquivo. Os cartões vazios não são comprovantes reais; os créditos acessíveis é que fornecem os dados. Não travo. Pularia tentar tocar os cartões da ilustração esperando baixar os sons.
 
-**PrêÂ¡tica:** abrir crêÂ©ditos, escolher arquivos, registrar origem/condiêÂ§êÂ£o/alteraêÂ§êÂµes e copiar crêÂ©dito da mêÂºsica. A narraêÂ§êÂ£o sintêÂ©tica tem autorizaêÂ§êÂ£o de reutilizaêÂ§êÂ£o declarada nos crêÂ©ditos; a referêÂªncia privada da voz nêÂ£o êÂ© distribuêÂ­da. A e B sêÂ£o descritas lêÂ¡ como misturas didêÂ¡ticas locais, nêÂ£o exportaêÂ§êÂµes comprovadas de CapCut.
+**Prática:** abrir créditos, escolher arquivos, registrar origem/condição/alterações e copiar crédito da música. A narração sintética tem autorização de reutilização declarada nos créditos; a referência privada da voz não é distribuída. A e B são descritas lá como misturas didáticas locais, não exportações comprovadas de CapCut.
 
-**Promessa:** organizar arquivos e condiêÂ§êÂµes de reutilizaêÂ§êÂ£o êÂ© coberto pelo kit e pelo modelo. Fonte sem condiêÂ§êÂ£o clara fica pendente; isso nêÂ£o êÂ© tratado como autorizaêÂ§êÂ£o obtida.
+**Promessa:** organizar arquivos e condições de reutilização é coberto pelo kit e pelo modelo. Fonte sem condição clara fica pendente; isso não é tratado como autorização obtida.
 
-**Uma melhoria principal:** explicitar que o registro vale tambêÂ©m para voz e misturas se forem escolhidas, com os dados jêÂ¡ presentes na pêÂ¡gina de crêÂ©ditos, alêÂ©m de mêÂºsica e efeitos citados no checklist.
+**Uma melhoria principal:** explicitar que o registro vale também para voz e misturas se forem escolhidas, com os dados já presentes na página de créditos, além de música e efeitos citados no checklist.
 
-## VerificaêÂ§êÂµes do kit e limites
+## Verificações do kit e limites
 
-O ZIP contêÂ©m seis fontes (voz, mêÂºsica, xêÂ­cara, colher, papel, ambiente), duas misturas de comparaêÂ§êÂ£o e CREDITOS-AUDIO.md. As pêÂ¡ginas 2/3 ligam assets/kit-audio.zip e creditos.html, existentes na raiz usada pelo curso montado. NêÂ£o testei o download por navegador ou publicaêÂ§êÂ£o remota.
+O ZIP contém seis fontes (voz, música, xícara, colher, papel, ambiente), duas misturas de comparação e CREDITOS-AUDIO.md. As páginas 2/3 ligam assets/kit-audio.zip e creditos.html, existentes na raiz usada pelo curso montado. Não testei o download por navegador ou publicação remota.
 
-Li audio-verificacao.json: duraêÂ§êÂ£o, pico/RMS, tamanho dos oito arquivos e transcriêÂ§êÂ£o da voz estêÂ£o registrados. O documento informa anêÂ¡lise numêÂ©rica e transcriêÂ§êÂ£o automatizada, expressamente sem avaliaêÂ§êÂ£o auditiva humana. NêÂ£o concluo que mêÂºsica, fala, efeitos ou mistura ê¢â¬Åsoam bemê¢â¬Â a partir desses nêÂºmeros. A revisêÂ£o confirma disponibilidade/documentaêÂ§êÂ£o e instruêÂ§êÂµes de escuta, nêÂ£o a experiêÂªncia auditiva final.
+Li audio-verificacao.json: duração, pico/RMS, tamanho dos oito arquivos e transcrição da voz estão registrados. O documento informa análise numérica e transcrição automatizada, expressamente sem avaliação auditiva humana. Não concluo que música, fala, efeitos ou mistura “soam bem” a partir desses números. A revisão confirma disponibilidade/documentação e instruções de escuta, não a experiência auditiva final.
 
 ## Julgamento da rodada
 
-| Aula | Duda | SêÂ©rgio | Nota |
+| Aula | Duda | Sérgio | Nota |
 |---|---:|---:|---:|
 | 1 | 9 | 9 | 9 |
 | 2 | 9 | 8,5 | 8,5 |
 | 3 | 9 | 9 | 9 |
 
-Aula 2 retorna para a correêÂ§êÂ£o pontual de extraêÂ§êÂ£o e distinêÂ§êÂ£o entre seis fontes e duas misturas. As figuras carregaram e os blocos observados sêÂ£o legêÂ­veis em 390 px. Estudo e pendêÂªncia nêÂ£o foram contados como produêÂ§êÂ£o. NêÂ£o houve escuta humana nem teste completo do curso.
+Aula 2 retorna para a correção pontual de extração e distinção entre seis fontes e duas misturas. As figuras carregaram e os blocos observados são legíveis em 390 px. Estudo e pendência não foram contados como produção. Não houve escuta humana nem teste completo do curso.
 
-## ConferêÂªncia final apêÂ³s correêÂ§êÂ£o da aula 2
+## Conferência final após correção da aula 2
 
-O HTML remontado agora orienta extrair o ZIP pelo aplicativo de arquivos, nomeia voz/musica/xicara/colher/papel/ambiente como as seis fontes da prêÂ¡tica e manda guardar comparacao-a/comparacao-b separadas como demonstraêÂ§êÂµes. O aviso junto ao link e a ajuda tambêÂ©m distinguem mistura pronta de camada isolada. Isso resolve a dêÂºvida observada no conteêÂºdo real do pacote.
+O HTML remontado agora orienta extrair o ZIP pelo aplicativo de arquivos, nomeia voz/musica/xicara/colher/papel/ambiente como as seis fontes da prática e manda guardar comparacao-a/comparacao-b separadas como demonstrações. O aviso junto ao link e a ajuda também distinguem mistura pronta de camada isolada. Isso resolve a dúvida observada no conteúdo real do pacote.
 
-**Aula 2: Duda 9/10, SêÂ©rgio 9/10. Resultado final do bloco: 9/9/9.** As capturas vistas antes da correêÂ§êÂ£o permanecem evidêÂªncia da rodada inicial; a conferêÂªncia adicional foi textual. A fonte sonora estêÂ¡ sendo refinada em paralelo, portanto os nêÂ­veis consultados anteriormente nêÂ£o sêÂ£o tratados como valores finais. NêÂ£o houve avaliaêÂ§êÂ£o auditiva humana.
+**Aula 2: Duda 9/10, Sérgio 9/10. Resultado final do bloco: 9/9/9.** As capturas vistas antes da correção permanecem evidência da rodada inicial; a conferência adicional foi textual. A fonte sonora está sendo refinada em paralelo, portanto os níveis consultados anteriormente não são tratados como valores finais. Não houve avaliação auditiva humana.

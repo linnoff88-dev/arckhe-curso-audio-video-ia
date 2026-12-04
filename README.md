@@ -27,7 +27,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/cursos/294-audio-que-vende-voz-musica-e-sound-design-v6-2/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
 <!-- /arckhe-backlink:v1 -->
