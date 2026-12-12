@@ -111,7 +111,7 @@
         },
         {
           "title": "Descreva a açêo se precisar buscar ou gerar",
-          "concept": "Um pedido útil informa objeto, açêo, espaço e duraçêo aproximada. Exemplo: xícara cerâmica pousando numa mesa de madeira, um contato curto, ambiente interno, sem fala nem música. Uma descriçêo genérica como som cARCKH�tográfico nêo identifica o evento.",
+          "concept": "Um pedido útil informa objeto, açêo, espaço e duraçêo aproximada. Exemplo: xícara cerâmica pousando numa mesa de madeira, um contato curto, ambiente interno, sem fala nem música. Uma descriçêo genérica como som cinematográfico nêo identifica o evento.",
           "why": "Para esta prática, os efeitos do kit bastam. Se usar um gerador, confirme o recurso e o custo e revise a duraçêo real. Uma ferramenta pode acrescentar reverberaçêo ou sons indesejados. A biblioteca própria deve guardar a versêo limpa e uma nota sobre a fonte.",
           "practice": "Continuaçêo opcional: grave um objeto seu e compare com o efeito escolhido.",
           "caution": "Nêo aumente demais um ruído fraco a ponto de tornar o fundo mais alto que o evento."

@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Duda, 31, produtora**, familiarizada com edição; **Sérgio, 56, livreiro**, usuário de celular, WhatsApp e chat ocasional, iniciante em produção de áudio. Intervalo simulado de 15 minutos. As avaliações abaixo são inferências de leitura, não depoimentos ou observações de pessoas reais.
 
-Evidências: `AGENTS.md`, `context/overview.md`, fontes das aulas 4–6 em `context/aulas-editoriais.json` e `context/conteudo-base.json`, HTML montado, `creditos.html`, conteúdo e integridade de `assets/kit-audio.zip`, `context/audio-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/curso-audio-video-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
+Evidências: `AGENTS.md`, `context/overview.md`, fontes das aulas 4–6 em `context/aulas-editoriais.json` e `context/conteudo-base.json`, HTML montado, `creditos.html`, conteúdo e integridade de `assets/kit-audio.zip`, `context/audio-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/arckhe-curso-audio-video-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
 
 **Limites:** não ouvi os áudios, não usei CapCut/ARCKHÉ AIVOX/ElevenLabs/Suno, não realizei teste humano nem medi duração das práticas. O registro de verificação declara análise numérica e transcrição Groq; não o trato como escuta humana ou aprovação de qualidade sonora. As capturas mostram controles de áudio antes de reprodução, com 0:00; isso, sozinho, não comprova falha nem reprodução bem-sucedida.
 
