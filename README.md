@@ -1,4 +1,4 @@
-[![arckhe-curso-audio-video-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
+[![arckhe-curso-audio-video-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/)
 
 # Áudio que Vende: Voz, Música e Sound Design v6.2
 
@@ -8,7 +8,7 @@ Imagens Codex. Voz sintetizada pelo ARCKHÉ AIVOX/Chatterbox; música e efeitos 
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -27,7 +27,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-audio-video-ia/guia/)
 <!-- /arckhe-backlink:v1 -->
